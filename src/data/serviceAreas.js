@@ -56,6 +56,9 @@ export const areas = [
   { slug: 'daniel-island', name: 'Daniel Island', countySlug: 'berkeley-county-sc', zip: '29492', popularService: 'Window Cleaning', image: null },
   { slug: 'goose-creek', name: 'Goose Creek', countySlug: 'berkeley-county-sc', zip: '29445', popularService: 'Soft Washing', image: null },
   { slug: 'summerville', name: 'Summerville', countySlug: 'dorchester-county-sc', zip: '29483', popularService: 'Pressure Washing', image: null },
+  { slug: 'beaufort', name: 'Beaufort', countySlug: 'beaufort-county-sc', zip: '29902', popularService: 'Window Cleaning', image: null },
+  { slug: 'hilton-head-island', name: 'Hilton Head Island', countySlug: 'beaufort-county-sc', zip: '29926', popularService: 'Window Cleaning', image: null },
+  { slug: 'bluffton', name: 'Bluffton', countySlug: 'beaufort-county-sc', zip: '29910', popularService: 'Window Cleaning', image: null },
 ];
 
 export const countyPath = (countySlug) => `/service-areas/${countySlug}`;

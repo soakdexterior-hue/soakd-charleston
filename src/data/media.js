@@ -69,6 +69,14 @@ export const WINDOW_CLEANING = {
   poleElevatedHome: '/images/window-cleaning/window-cleaning-25.webp', // water-fed pole, upper windows on a raised home
   oceanfrontSlidingDoor: '/images/window-cleaning/window-cleaning-26.webp', // sliding glass door onto oceanfront deck
 
+  // Beaufort County residential (December '26 batch — historic, island and family homes)
+  dividedLightHistoric: '/images/window-cleaning/window-cleaning-27.webp', // squeegee on six-over-six panes, shuttered historic house
+  ladderHistoricRiverHome: '/images/window-cleaning/window-cleaning-28.webp', // ladder, upper windows, porch home on a tidal river
+  oceanViewPictureWindow: '/images/window-cleaning/window-cleaning-29.webp', // interior squeegee, floor-to-ceiling glass onto dunes
+  saltFilmBeachHouse: '/images/window-cleaning/window-cleaning-30.webp', // wiping salt film, beach house on pilings, sea oats
+  screenRinseBackyard: '/images/window-cleaning/window-cleaning-31.webp', // hosing removed screens on a lawn under pines
+  familyKitchenDoor: '/images/window-cleaning/window-cleaning-32.webp', // wiping smudges off kitchen back door, dog watching
+
   // Commercial / urban
   storefront: '/images/window-cleaning/window-cleaning-04.webp', // street-level storefront
   officeInterior: '/images/window-cleaning/window-cleaning-06.webp', // office interior glazing

@@ -63,6 +63,10 @@ import danielIsland from './berkeley-county-sc/daniel-island.js';
 import sullivansIsland from './charleston-county-sc/sullivans-island.js';
 import isleOfPalms from './charleston-county-sc/isle-of-palms.js';
 import seabrookIsland from './charleston-county-sc/seabrook-island.js';
+// December '26 batch
+import beaufortCity from './beaufort-county-sc/beaufort.js';
+import hiltonHeadIsland from './beaufort-county-sc/hilton-head-island.js';
+import bluffton from './beaufort-county-sc/bluffton.js';
 
 // ─── Registered pages ────────────────────────────────────────────────────────
 // Add each new page module here. The legacy flat service pages
@@ -90,6 +94,10 @@ export const seoPages = [
   sullivansIsland,
   isleOfPalms,
   seabrookIsland,
+  // December '26
+  beaufortCity,
+  hiltonHeadIsland,
+  bluffton,
 ];
 
 // ─── Root hubs ───────────────────────────────────────────────────────────────

@@ -24,7 +24,7 @@ export default function PressureWashing() {
       />
       <section className="relative overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-20">
-          <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/db442dc11_generated_01ad29cc.png" alt="Professional pressure washing service in Charleston SC" className="w-full h-full object-cover" />
+          <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/b6652a928_AJwashingporch2.png" alt="Professional pressure washing service in Charleston SC" className="w-full h-full object-cover" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-primary/80 to-primary" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 py-20 md:py-28 text-center">

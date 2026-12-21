@@ -54,8 +54,8 @@ export default {
     why: {
       heading: 'Why Exceptional Window Cleaning in Charleston, SC Matters',
       subheading: 'Coastal Care. Brighter Views.',
-      image: IMAGES.windowCleaningHero,
-      imageAlt: 'Squeegee cleaning an arched window on a historic Charleston SC home',
+      image: IMAGES.doubleCleaning,
+      imageAlt: 'Soakd crew cleaning the exterior and windows of a white Charleston SC home',
       items: [
         {
           title: 'Coastal Exposure Can Affect Window Clarity',

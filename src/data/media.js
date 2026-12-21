@@ -15,15 +15,15 @@ export const IMAGES = {
   logo: `${CDN}/e8ae08491_Soakdlogo2.jpg`,
 
   // Service imagery
-  windowCleaningHero: `${CDN}/cb3a1e018_generated_67b0b0b3.png`,
+  windowCleaningHero: `${CDN}/5c61a750a_waterfedpolepic.jpg`,
   windowCleaningCrew: `${CDN}/29793a4e1_Jackwashingwindow.png`,
   windowBeforeAfter: `${CDN}/3332bdd29_Beforeandafter.jpg`,
-  pressureWashingHero: `${CDN}/db442dc11_generated_01ad29cc.png`,
+  pressureWashingHero: `${CDN}/b6652a928_AJwashingporch2.png`,
   pressureWashingCrew: `${CDN}/5345576dc_baylorsoakd.jpg`,
   porchWashing: `${CDN}/b6652a928_AJwashingporch2.png`,
-  softWashingHero: `${CDN}/ae57edefc_generated_17952509.png`,
+  softWashingHero: `${CDN}/b6652a928_AJwashingporch2.png`,
   roofWashing: `${CDN}/2fc103a53_roofwash.png`,
-  gutterCleaningHero: `${CDN}/f83ec5140_generated_9c30a3c3.png`,
+  gutterCleaningHero: `${CDN}/5650f7cc5_doublecleaning.png`,
   doubleCleaning: `${CDN}/5650f7cc5_doublecleaning.png`,
 
   // Brand / team

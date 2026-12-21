@@ -75,7 +75,7 @@ export default function RoofWashing() {
             </div>
             <div className="space-y-6">
               <div className="rounded-2xl overflow-hidden shadow-lg">
-                <img src={IMAGES.roofWashing} alt="Roof washing removing black algae streaks from a Charleston SC roof" className="w-full" />
+                <img src={IMAGES.roofWashing} alt="Roof washing removing black algae streaks from a Charleston SC roof" className="w-full aspect-[4/5] object-cover" />
               </div>
               <div className="bg-white rounded-2xl p-8 border shadow-sm">
                 <div className="flex items-center gap-3 mb-4">

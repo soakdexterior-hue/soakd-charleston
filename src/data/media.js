@@ -12,7 +12,7 @@
 const CDN = 'https://media.base44.com/images/public/69bdabf65e992908c9993001';
 
 export const IMAGES = {
-  logo: `${CDN}/e8ae08491_Soakdlogo2.jpg`,
+  logo: `${CDN}/e35df7792_Soakdlogo1.jpg/v1/crop/x_80,y_70,w_1000,h_800/fill/w_500,h_400/soakd-logo.jpg`,
 
   // Service imagery
   windowCleaningHero: `${CDN}/5c61a750a_waterfedpolepic.jpg`,

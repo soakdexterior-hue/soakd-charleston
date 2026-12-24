@@ -16,7 +16,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/johns-island.jpg',
 
-  metaTitle: 'Comprehensive Window Cleaning in Johns Island, SC | Soakd',
+  metaTitle: 'Comprehensive Window Cleaning in Johns Island, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers comprehensive window cleaning in Johns Island, SC with detailed care for clearer glass and easier property upkeep. Call Now!',
 

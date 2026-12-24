@@ -24,7 +24,7 @@ export default function Contact() {
   return (
     <>
       <SEO
-        title="Free Quote | Soakd Window Cleaning Charleston SC"
+        title="Free Quote | Soakd Pressure Washing"
         description="Request a free quote for window cleaning, pressure washing, soft washing or gutter cleaning in Charleston SC. We respond within 1 hour. Call 843-826-6708."
         canonical="/contact"
       />

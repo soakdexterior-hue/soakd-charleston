@@ -15,7 +15,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/berkeley-county-sc.jpg',
 
-  metaTitle: 'Trusted Window Cleaning in Berkeley County, SC | Soakd',
+  metaTitle: 'Trusted Window Cleaning in Berkeley County, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd provides trusted window cleaning in Berkeley County, SC with detailed care for clearer, cleaner windows and convenient service. Call Now!',
 

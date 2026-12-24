@@ -23,7 +23,7 @@ export default function SEO({
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />
-      <meta property="og:site_name" content="Soakd Window Cleaning" />
+      <meta property="og:site_name" content="Soakd Pressure Washing" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={fullCanonical} />

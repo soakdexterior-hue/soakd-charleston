@@ -20,7 +20,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/beaufort-county-sc/bluffton.jpg',
 
-  metaTitle: 'Efficient Window Cleaning in Bluffton, SC | Soakd',
+  metaTitle: 'Efficient Window Cleaning in Bluffton, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers efficient window cleaning in Bluffton, SC with detailed glass care for family homes and residential properties. Call Now!',
 

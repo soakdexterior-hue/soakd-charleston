@@ -15,7 +15,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/colleton-county-sc.jpg',
 
-  metaTitle: 'Superior Window Cleaning in Colleton County, SC | Soakd',
+  metaTitle: 'Superior Window Cleaning in Colleton County, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers superior window cleaning in Colleton County, SC with detailed care for clearer glass and well-maintained properties. Call Now!',
 

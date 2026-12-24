@@ -69,7 +69,7 @@ export default function Header() {
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
             <Link to="/" className="flex items-center">
-              <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/e8ae08491_Soakdlogo2.jpg" alt="Soakd Window Cleaning" className="h-14 w-auto object-contain" style={{ imageRendering: 'crisp-edges' }} />
+              <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/e35df7792_Soakdlogo1.jpg/v1/crop/x_80,y_70,w_1000,h_800/fill/w_500,h_400/soakd-logo.jpg" alt="Soakd Pressure Washing" className="h-14 w-auto object-contain" style={{ imageRendering: 'crisp-edges' }} />
             </Link>
 
             {/* Desktop nav */}

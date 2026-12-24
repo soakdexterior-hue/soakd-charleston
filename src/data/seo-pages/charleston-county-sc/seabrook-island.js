@@ -19,7 +19,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/seabrook-island.jpg',
 
-  metaTitle: 'Dedicated Window Cleaning in Seabrook Island, SC | Soakd',
+  metaTitle: 'Dedicated Window Cleaning in Seabrook Island, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers dedicated window cleaning in Seabrook Island, SC for clearer glass and detailed coastal home care. Schedule service. Call Now!',
 

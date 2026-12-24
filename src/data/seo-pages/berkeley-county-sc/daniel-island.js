@@ -18,7 +18,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/berkeley-county-sc/daniel-island.jpg',
 
-  metaTitle: 'Meticulous Window Cleaning in Daniel Island, SC | Soakd',
+  metaTitle: 'Meticulous Window Cleaning in Daniel Island, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers meticulous window cleaning in Daniel Island, SC with detailed care for clearer glass and polished properties. Schedule service. Call Now!',
 

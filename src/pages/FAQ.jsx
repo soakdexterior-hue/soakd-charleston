@@ -77,7 +77,7 @@ const FAQ_SCHEMA = {
       "name": "Are you insured and licensed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Soakd Window Cleaning is fully insured with general liability coverage on every job. This protects your home and your property if anything unexpected occurs. We strongly advise against hiring any exterior cleaning company that cannot provide proof of insurance."
+        "text": "Yes. Soakd Pressure Washing is fully insured with general liability coverage on every job. This protects your home and your property if anything unexpected occurs. We strongly advise against hiring any exterior cleaning company that cannot provide proof of insurance."
       }
     },
     {
@@ -152,7 +152,7 @@ export default function FAQ() {
   return (
     <>
       <SEO
-        title="FAQ | Window Cleaning & Pressure Washing Questions | Soakd Charleston SC"
+        title="FAQ | Window Cleaning & Pressure Washing Questions | Soakd Pressure Washing"
         description="Get answers to your top questions about window cleaning, soft washing, pressure washing, gutter cleaning, and roof cleaning in Charleston SC. Call Soakd at 843-826-6708."
         canonical="/faq"
         schema={FAQ_SCHEMA}

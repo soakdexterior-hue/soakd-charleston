@@ -20,7 +20,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/isle-of-palms.jpg',
 
-  metaTitle: 'Thorough Window Cleaning in Isle of Palms, SC | Soakd',
+  metaTitle: 'Thorough Window Cleaning in Isle of Palms, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers thorough window cleaning in Isle of Palms, SC for clearer glass and detailed coastal property care. Schedule service. Call Now!',
 

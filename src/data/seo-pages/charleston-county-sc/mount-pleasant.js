@@ -17,7 +17,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/mount-pleasant.jpg',
 
-  metaTitle: 'Dependable Window Cleaning in Mount Pleasant, SC | Soakd',
+  metaTitle: 'Dependable Window Cleaning in Mount Pleasant, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers dependable window cleaning in Mount Pleasant, SC with detailed care for clearer glass and easier home upkeep. Schedule service. Call Now!',
 

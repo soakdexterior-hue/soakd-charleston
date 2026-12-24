@@ -17,7 +17,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc.jpg',
 
-  metaTitle: 'Premier Window Cleaning in Charleston County, SC | Soakd',
+  metaTitle: 'Premier Window Cleaning in Charleston County, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers premier window cleaning in Charleston County, SC for cleaner glass and detailed property care. Refresh your home’s windows. Call Now!',
 

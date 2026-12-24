@@ -19,7 +19,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/beaufort-county-sc/beaufort.jpg',
 
-  metaTitle: 'Specialized Window Cleaning in Beaufort, SC | Soakd',
+  metaTitle: 'Specialized Window Cleaning in Beaufort, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers specialized window cleaning in Beaufort, SC for historic and modern homes, with detailed glass and window care. Call Now!',
 

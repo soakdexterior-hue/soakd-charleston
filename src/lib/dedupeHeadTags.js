@@ -2,7 +2,7 @@
  * Removes Base44's platform-injected SEO tags wherever the page supplies its own.
  *
  * Base44 hosting injects a generic description, canonical, Open Graph and
- * Twitter set ("{first URL segment} on Soakd Charleston…") into every served
+ * Twitter set ("{first URL segment} on {app name}…") into every served
  * page, ahead of the tags react-helmet-async renders. Crawlers read the first
  * tag of each kind, so every /service-areas/* page reported "Service Areas"
  * and pages carried two canonicals.

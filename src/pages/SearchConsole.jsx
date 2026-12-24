@@ -50,7 +50,7 @@ export default function SearchConsole() {
   return (
     <>
       <SEO
-        title="Search Console Dashboard | Soakd Charleston"
+        title="Search Console Dashboard | Soakd Pressure Washing"
         description="Google Search Console performance data for soakdcharleston.com"
         canonical="/search-console"
       />

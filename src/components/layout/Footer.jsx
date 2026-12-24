@@ -23,7 +23,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Link to="/" className="flex items-center mb-4">
-              <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/e8ae08491_Soakdlogo2.jpg" alt="Soakd Window Cleaning" className="h-16 w-auto object-contain" />
+              <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/e35df7792_Soakdlogo1.jpg/v1/crop/x_80,y_70,w_1000,h_800/fill/w_500,h_400/soakd-logo.jpg" alt="Soakd Pressure Washing" className="h-16 w-auto object-contain" />
             </Link>
             <p className="text-white/70 text-sm leading-relaxed mb-2">
               Proudly serving the Lowcountry one spotless window at a time 🪟
@@ -131,7 +131,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pb-12">
         <div className="rounded-xl overflow-hidden border border-white/10">
           <iframe
-            title="SoakD on Google Maps"
+            title="Soakd Pressure Washing on Google Maps"
             src={GOOGLE_BUSINESS.embedUrl}
             className="w-full h-64 sm:h-80 border-0"
             loading="lazy"
@@ -145,7 +145,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-white/50 text-sm">
-            © 2026 Soakd Window Cleaning. All Rights Reserved.
+            © 2026 Soakd Pressure Washing. All Rights Reserved.
           </p>
           <div className="flex items-center gap-6 text-white/50 text-sm">
              <Link to="/services" className="hover:text-white/80 transition-colors">Services</Link>

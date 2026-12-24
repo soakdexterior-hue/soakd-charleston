@@ -18,7 +18,7 @@ export default function PressureWashing() {
   return (
     <>
       <SEO
-        title="Pressure Washing Charleston SC | Soakd Exterior"
+        title="Pressure Washing Charleston SC | Soakd Pressure Washing"
         description="Expert pressure washing in Charleston SC. House washing, driveway cleaning & more. Fast response. Free quote at 843-826-6708."
         canonical="/pressure-washing"
       />

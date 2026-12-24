@@ -19,7 +19,7 @@ export default function RoofWashing() {
   return (
     <>
       <SEO
-        title="Roof Washing Services Charleston SC | Soakd"
+        title="Roof Washing Services Charleston SC | Soakd Pressure Washing"
         description="Professional roof washing in Charleston SC. Safe low-pressure soft washing removes algae, black streaks, and moss without damaging shingles or voiding your warranty. Call 843-826-6708."
         canonical="/roof-washing"
       />

@@ -130,7 +130,7 @@ export default function AboutMedia() {
     <>
       <Helmet>
         <meta name="robots" content="noindex" />
-        <title>About Page Media | Soakd Charleston</title>
+        <title>About Page Media | Soakd Pressure Washing</title>
       </Helmet>
       <div className="min-h-screen bg-muted/30 py-8 md:py-12">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">

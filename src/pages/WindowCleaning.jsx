@@ -18,7 +18,7 @@ export default function WindowCleaning() {
   return (
     <>
       <SEO
-        title="Professional Window Cleaning Charleston SC | Soakd"
+        title="Professional Window Cleaning Charleston SC | Soakd Pressure Washing"
         description="Professional residential window cleaning in Charleston, Summerville & Mount Pleasant SC. Clean Window Guarantee. Free quotes. Call 843-826-6708."
         canonical="/window-cleaning"
       />

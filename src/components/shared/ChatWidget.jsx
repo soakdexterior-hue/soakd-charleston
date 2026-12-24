@@ -27,7 +27,7 @@ export default function ChatWidget() {
         <div className="mb-4 w-80 bg-white rounded-2xl shadow-2xl border overflow-hidden">
           <div className="bg-primary text-white p-4 flex items-center justify-between">
             <div>
-              <p className="font-semibold">Soakd Window Cleaning</p>
+              <p className="font-semibold">Soakd Pressure Washing</p>
               <p className="text-xs text-white/70">We respond within 1 hour</p>
             </div>
             <button onClick={() => setOpen(false)}>

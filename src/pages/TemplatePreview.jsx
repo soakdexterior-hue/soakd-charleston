@@ -37,10 +37,10 @@ const SERVICE_SAMPLE = {
   hero: {
     headline: 'Professional Window Cleaning in Mount Pleasant, SC',
     subtext:
-      'Soakd Window Cleaning delivers streak-free interior and exterior window cleaning for homes across Mount Pleasant and the surrounding Lowcountry. Every job is handled by a fully insured local crew, and [Soakd Window Cleaning](/) backs the results with our Clean Window Guarantee.',
+      'Soakd Pressure Washing delivers streak-free interior and exterior window cleaning for homes across Mount Pleasant and the surrounding Lowcountry. Every job is handled by a fully insured local crew, and [Soakd Pressure Washing](/) backs the results with our Clean Window Guarantee.',
     image: IMAGES.windowCleaningHero,
     imageAlt: 'Professional window cleaning on a Mount Pleasant SC home',
-    imageCredit: 'Soakd Window Cleaning',
+    imageCredit: 'Soakd Pressure Washing',
     formTitle: 'Get a Free Quote in Mount Pleasant',
     formPreselectService: 'window-cleaning',
   },
@@ -139,7 +139,7 @@ const LOCATION_SAMPLE = {
   hero: {
     headline: 'Exterior Cleaning Services in Charleston County, SC',
     subtext:
-      'Soakd Window Cleaning serves homeowners across Charleston County — from the peninsula out to the barrier islands. [Soakd Window Cleaning](/) is locally owned, fully insured, and backs every job with our Clean Window Guarantee.',
+      'Soakd Pressure Washing serves homeowners across Charleston County — from the peninsula out to the barrier islands. [Soakd Pressure Washing](/) is locally owned, fully insured, and backs every job with our Clean Window Guarantee.',
     image: IMAGES.truck,
     imageAlt: 'The Soakd truck on a job in Charleston County SC',
     formTitle: 'Get a Free Quote in Charleston County',
@@ -250,7 +250,7 @@ export default function TemplatePreview() {
   return (
     <>
       <SEOHead
-        title="Template Preview | Soakd"
+        title="Template Preview | Soakd Pressure Washing"
         description="Internal preview of the SEO page template. Not indexed."
         canonical="/template-preview"
         noindex

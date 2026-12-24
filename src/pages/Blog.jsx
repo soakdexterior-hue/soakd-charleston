@@ -17,8 +17,8 @@ const BLOG_POSTS = [
     title: "How Often Should You Clean Your Windows in Charleston SC?",
     date: "March 2026",
     category: "Window Cleaning",
-    seoTitle: "How Often Should You Clean Your Windows in Charleston SC? | Soakd",
-    metaDescription: "Wondering how often to clean your windows in Charleston SC? Soakd Window Cleaning shares expert tips for Lowcountry homeowners. Call 843-826-6708!",
+    seoTitle: "How Often Should You Clean Your Windows in Charleston SC? | Soakd Pressure Washing",
+    metaDescription: "Wondering how often to clean your windows in Charleston SC? Soakd Pressure Washing shares expert tips for Lowcountry homeowners. Call 843-826-6708!",
     intro: "If you live in the Lowcountry, Charleston's climate is beautiful — but it can be brutal on your home's exterior. Between the salt air, summer humidity, pollen season, and occasional storms, your windows take a beating year-round.",
     sections: [
       {
@@ -45,7 +45,7 @@ const BLOG_POSTS = [
         body: "Contaminants like hard water minerals, salt, and oxidation can permanently etch into the glass surface. Once etched, the damage cannot be reversed by cleaning alone — it requires glass restoration or full window replacement, which can cost thousands. Regular professional window cleaning in Charleston SC is a fraction of that cost.",
       },
       {
-        heading: "Why Lowcountry Homeowners Choose Soakd Window Cleaning",
+        heading: "Why Lowcountry Homeowners Choose Soakd Pressure Washing",
         body: "We've built our reputation on three things: showing up fast, doing the job right, and standing behind our work with our Clean Window Guarantee. With 200+ five-star Google reviews and the fastest response time in Charleston, Soakd is the window cleaning company your neighbors trust in West Ashley, Mount Pleasant, James Island, and beyond.",
       },
     ],
@@ -57,7 +57,7 @@ const BLOG_POSTS = [
     title: "Pressure Washing vs Soft Washing: What's Right for Your Lowcountry Home?",
     date: "March 2026",
     category: "Pressure Washing & Soft Washing",
-    seoTitle: "Pressure Washing vs Soft Washing Charleston SC | Soakd",
+    seoTitle: "Pressure Washing vs Soft Washing Charleston SC | Soakd Pressure Washing",
     metaDescription: "Not sure if you need pressure washing or soft washing in Charleston SC? Soakd explains the difference and which is safe for your home. Free quotes at 843-826-6708.",
     intro: "One of the most common questions we get from Charleston homeowners is: do I need pressure washing or soft washing? The honest answer depends on what surface you're cleaning and what kind of buildup you're dealing with.",
     sections: [
@@ -97,7 +97,7 @@ const BLOG_POSTS = [
     title: "5 Reasons Charleston Homeowners Should Clean Their Windows Before Selling",
     date: "March 2026",
     category: "Window Cleaning & Home Value",
-    seoTitle: "Clean Windows Before Selling Your Home in Charleston SC | Soakd",
+    seoTitle: "Clean Windows Before Selling Your Home in Charleston SC | Soakd Pressure Washing",
     metaDescription: "Selling your home in Charleston SC? Professional window cleaning dramatically increases curb appeal and buyer first impressions. Call Soakd at 843-826-6708.",
     intro: "If you're getting ready to list your home in Charleston, Summerville, or Mount Pleasant, don't overlook one of the highest-ROI improvements most sellers miss: professional window cleaning.",
     sections: [
@@ -130,7 +130,7 @@ const BLOG_POSTS = [
     title: "Why Gutter Cleaning in Charleston SC Is Critical for Your Home",
     date: "March 2026",
     category: "Gutter Cleaning",
-    seoTitle: "Gutter Cleaning Charleston SC | Why It Matters | Soakd",
+    seoTitle: "Gutter Cleaning Charleston SC | Why It Matters | Soakd Pressure Washing",
     metaDescription: "Clogged gutters in Charleston SC can cause serious water damage, foundation issues, and roof rot. Learn why regular gutter cleaning is essential. Call Soakd: 843-826-6708.",
     intro: "Most Charleston homeowners don't think about their gutters — until they have a major water problem. Clogged gutters are one of the leading causes of preventable home damage in the Lowcountry, and professional gutter cleaning is one of the most cost-effective services you can invest in.",
     sections: [
@@ -170,7 +170,7 @@ const BLOG_POSTS = [
     title: "How to Choose the Best Window Cleaning Company in Charleston SC",
     date: "March 2026",
     category: "Window Cleaning Tips",
-    seoTitle: "Best Window Cleaning Company in Charleston SC | Soakd",
+    seoTitle: "Best Window Cleaning Company in Charleston SC | Soakd Pressure Washing",
     metaDescription: "Looking for the best window cleaning company in Charleston SC? Here's exactly what to look for — and why Soakd earns 5 stars from 200+ local homeowners. Call 843-826-6708.",
     intro: "Searching for a reliable window cleaning company in Charleston SC? With so many options, it can be hard to know who to trust with your home. Here's a straightforward guide to finding the right window cleaning professional — and the red flags to avoid.",
     sections: [
@@ -203,7 +203,7 @@ const BLOG_POSTS = [
     title: "Soft Washing Your Roof in Charleston SC: What You Need to Know",
     date: "March 2026",
     category: "Soft Washing",
-    seoTitle: "Roof Soft Washing Charleston SC | Safe Roof Cleaning | Soakd",
+    seoTitle: "Roof Soft Washing Charleston SC | Safe Roof Cleaning | Soakd Pressure Washing",
     metaDescription: "Black streaks on your roof in Charleston SC? Soft washing safely removes algae and mold without voiding your warranty. Get a free quote from Soakd: 843-826-6708.",
     intro: "If you've noticed black streaks, green moss, or dark staining on your roof, you're not alone. It's one of the most common concerns we hear from Charleston homeowners — and the good news is that it's completely fixable with professional soft washing.",
     sections: [
@@ -236,7 +236,7 @@ const BLOG_POSTS = [
     title: "Soft Wash vs Pressure Wash: Which Is Right for Your Charleston Home?",
     date: "April 2026",
     category: "Soft Washing & Pressure Washing",
-    seoTitle: "Soft Wash vs Pressure Wash Charleston SC | Which Is Right for You? | Soakd",
+    seoTitle: "Soft Wash vs Pressure Wash Charleston SC | Which Is Right for You? | Soakd Pressure Washing",
     metaDescription: "Not sure whether you need soft washing or pressure washing for your Charleston home? Soakd explains which method is safe for each surface. Free estimate: 843-826-6708.",
     intro: "Homeowners across Charleston ask us the same question every week: should I get soft washing or pressure washing? The answer depends entirely on what surface you're cleaning and what's growing on it. Using the wrong method can damage your home — here's how to get it right.",
     sections: [
@@ -287,7 +287,7 @@ const BLOG_POSTS = [
     title: "How Often Should You Get Your Windows Professionally Cleaned? (And Why It Matters)",
     date: "April 2026",
     category: "Window Cleaning",
-    seoTitle: "How Often Should Windows Be Professionally Cleaned? | Soakd Charleston SC",
+    seoTitle: "How Often Should Windows Be Professionally Cleaned? | Soakd Pressure Washing",
     metaDescription: "Wondering how often to schedule professional window cleaning? Soakd covers residential and commercial schedules, signs to watch for, and why DIY falls short. Call 843-826-6708.",
     intro: "Most homeowners and business owners wait too long between professional window cleanings — and by then, damage from salt buildup, hard water stains, and oxidation is already underway. Here's a straightforward guide to how often you should schedule professional window washing in Charleston, SC.",
     sections: [
@@ -338,7 +338,7 @@ const BLOG_POSTS = [
     title: "Why Your Charleston Business Needs Regular Commercial Pressure Washing",
     date: "April 2026",
     category: "Commercial Cleaning",
-    seoTitle: "Commercial Pressure Washing Charleston SC | Soakd Exterior Cleaning",
+    seoTitle: "Commercial Pressure Washing Charleston SC | Soakd Pressure Washing",
     metaDescription: "Regular commercial pressure washing in Charleston SC protects your property, boosts curb appeal, and reduces liability. Get a free commercial quote from Soakd: 843-826-6708.",
     intro: "Your building's exterior is the first thing customers, clients, and tenants see. In Charleston's humid, coastal climate, grime, mold, mildew, and algae accumulate fast — and for commercial properties, that buildup costs you more than just appearances. Here's why regular commercial pressure washing is a smart investment for any Charleston business.",
     sections: [
@@ -381,7 +381,7 @@ const BLOG_POSTS = [
     title: "The Complete Guide to Pressure Washing Your Home's Exterior in Charleston, SC",
     date: "April 2026",
     category: "Pressure Washing",
-    seoTitle: "Complete Guide to Pressure Washing Home Exterior in Charleston SC | Soakd",
+    seoTitle: "Complete Guide to Pressure Washing Home Exterior in Charleston SC | Soakd Pressure Washing",
     metaDescription: "Everything Charleston homeowners need to know about pressure washing: surfaces, timing, professional vs DIY, and what to expect. Free quote: 843-826-6708.",
     intro: "Whether you're looking to clean your driveway, refresh your home's siding, or tackle a weathered deck, pressure washing is one of the most effective ways to restore your home's exterior. This complete guide covers everything Charleston, SC homeowners need to know before booking a pressure washing service.",
     sections: [
@@ -450,7 +450,7 @@ const BLOG_POSTS = [
     title: "Black Streaks on Your Roof? Here's What They Are and How to Remove Them Safely",
     date: "April 2026",
     category: "Roof Soft Washing",
-    seoTitle: "Black Streaks on Roof? Safe Roof Algae Removal Charleston SC | Soakd",
+    seoTitle: "Black Streaks on Roof? Safe Roof Algae Removal Charleston SC | Soakd Pressure Washing",
     metaDescription: "Black streaks on your roof are Gloeocapsa Magma algae — common in Charleston's humid climate. Soakd safely removes them with soft washing. Free quote: 843-826-6708.",
     intro: "If you've noticed dark black or gray streaks running down your roof, you're not imagining things — and it's not dirt. Those streaks are a sign of a living organism that's actively feeding on your shingles. Here's what's causing it, why it matters, and how to get rid of it safely.",
     sections: [
@@ -502,7 +502,7 @@ function BlogCard({ post, onRead }) {
         <h2 className="text-xl font-bold text-primary mb-3 leading-snug">{post.title}</h2>
         <p className="text-muted-foreground text-sm leading-relaxed mb-6 line-clamp-3">{post.intro}</p>
         <div className="flex items-center justify-between">
-          <span className="text-xs text-muted-foreground">{post.date} · Soakd Window Cleaning</span>
+          <span className="text-xs text-muted-foreground">{post.date} · Soakd Pressure Washing</span>
           <Button
             onClick={() => onRead(post)}
             className="bg-primary hover:bg-secondary text-white font-semibold text-sm"
@@ -540,7 +540,7 @@ function BlogPostView({ post, onBack }) {
           {post.category}
         </span>
         <h1 className="text-3xl md:text-4xl font-bold text-primary leading-tight mb-3">{post.title}</h1>
-        <p className="text-muted-foreground text-sm mb-8">{post.date} · Soakd Window Cleaning</p>
+        <p className="text-muted-foreground text-sm mb-8">{post.date} · Soakd Pressure Washing</p>
 
         <p className="text-base leading-relaxed text-foreground mb-8">{post.intro}</p>
 
@@ -602,8 +602,8 @@ export default function Blog() {
   return (
     <>
       <SEO
-        title="Blog | Window Cleaning Tips for Charleston SC Homeowners | Soakd"
-        description="Expert tips, guides and advice for Lowcountry homeowners from Soakd Window Cleaning. Learn when to clean windows, soft vs pressure washing, and more."
+        title="Blog | Window Cleaning Tips for Charleston SC Homeowners | Soakd Pressure Washing"
+        description="Expert tips, guides and advice for Lowcountry homeowners from Soakd Pressure Washing. Learn when to clean windows, soft vs pressure washing, and more."
         canonical="/blog"
       />
 
@@ -613,7 +613,7 @@ export default function Blog() {
           <span className="text-secondary font-semibold text-sm tracking-widest uppercase">Expert Advice</span>
           <h1 className="text-4xl md:text-5xl font-bold text-white mt-4 mb-4">The Soakd Blog</h1>
           <p className="text-white/75 max-w-xl mx-auto">
-            Tips, guides, and expert advice for Lowcountry homeowners from the team at Soakd Window Cleaning.
+            Tips, guides, and expert advice for Lowcountry homeowners from the team at Soakd Pressure Washing.
           </p>
         </div>
       </section>

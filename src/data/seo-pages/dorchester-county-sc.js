@@ -15,7 +15,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/dorchester-county-sc.jpg',
 
-  metaTitle: 'Expert Window Cleaning in Dorchester County, SC | Soakd',
+  metaTitle: 'Expert Window Cleaning in Dorchester County, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers expert window cleaning in Dorchester County, SC with detailed care for cleaner glass and well-kept homes. Schedule your service. Call Now!',
 

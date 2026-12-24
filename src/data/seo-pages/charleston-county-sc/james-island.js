@@ -16,7 +16,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/james-island.jpg',
 
-  metaTitle: 'Quality Window Cleaning in James Island, SC | Soakd',
+  metaTitle: 'Quality Window Cleaning in James Island, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd provides quality window cleaning in James Island, SC with detailed care for clearer glass and cleaner window areas. Schedule service. Call Now!',
 

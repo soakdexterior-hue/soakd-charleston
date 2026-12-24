@@ -16,7 +16,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/folly-beach.jpg',
 
-  metaTitle: 'Professional Window Cleaning in Folly Beach, SC | Soakd',
+  metaTitle: 'Professional Window Cleaning in Folly Beach, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers professional window cleaning in Folly Beach, SC with detailed care for clearer glass and coastal home upkeep. Schedule service. Call Now!',
 

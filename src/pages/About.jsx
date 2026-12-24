@@ -16,8 +16,8 @@ export default function About() {
   return (
     <>
       <SEO
-        title="About Soakd Window Cleaning | Serving the Lowcountry"
-        description="Locally owned and operated in Charleston SC for 2 years. Soakd Window Cleaning is built on trust, fast response, and a Clean Window Guarantee. Meet your Lowcountry cleaning team."
+        title="About Soakd Pressure Washing | Serving the Lowcountry"
+        description="Locally owned and operated in Charleston SC for 2 years. Soakd Pressure Washing is built on trust, fast response, and a Clean Window Guarantee. Meet your Lowcountry cleaning team."
         canonical="/about"
       />
       {/* Hero */}
@@ -40,7 +40,7 @@ export default function About() {
             <div>
               <h2 className="text-3xl font-bold text-foreground mb-6">Our Story</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Soakd Window Cleaning was born right here in the Lowcountry. For 2 years we've been helping Charleston homeowners keep their homes looking their absolute best.
+                Soakd Pressure Washing was born right here in the Lowcountry. For 2 years we've been helping Charleston homeowners keep their homes looking their absolute best.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 We're not a big faceless corporation — we're your neighbors, and we treat every home like it's our own. Our Clean Window Guarantee means we don't leave until you're 100% happy. Period.
@@ -65,7 +65,7 @@ export default function About() {
             </div>
             <div className="space-y-4">
               <div className="rounded-2xl overflow-hidden shadow-lg">
-                <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/cd46ad0fb_Soakdteam.jpg" alt="Soakd Window Cleaning team under Spanish moss oak trees in Charleston SC" className="w-full object-cover" />
+                <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/cd46ad0fb_Soakdteam.jpg" alt="Soakd Pressure Washing team under Spanish moss oak trees in Charleston SC" className="w-full object-cover" />
               </div>
               <div className="rounded-2xl overflow-hidden shadow-lg">
                 <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/624d3614d_Soakdteamwalking.jpg" alt="Soakd team walking ready for work in the Lowcountry" className="w-full object-cover" />

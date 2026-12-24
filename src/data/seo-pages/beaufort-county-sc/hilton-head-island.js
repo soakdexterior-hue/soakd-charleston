@@ -19,7 +19,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/beaufort-county-sc/hilton-head-island.jpg',
 
-  metaTitle: 'High-Quality Window Cleaning in Hilton Head Island, SC | Soakd',
+  metaTitle: 'High-Quality Window Cleaning in Hilton Head Island, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers high-quality window cleaning in Hilton Head Island, SC for coastal homes, vacation properties, and clearer ocean views. Call Now!',
 

@@ -35,10 +35,10 @@ Deno.serve(async (req) => {
                     "Content-Type": "application/json"
                 },
                 body: JSON.stringify({
-                    from: "Soakd Window Cleaning <onboarding@resend.dev>",
+                    from: "Soakd Pressure Washing <onboarding@resend.dev>",
                     to: [email],
-                    subject: "We Received Your Request — Soakd Window Cleaning",
-                    text: `Hi ${name}!\n\nThanks for reaching out to Soakd Window Cleaning! We received your request and will be calling or texting you within 10 minutes.\n\nWe look forward to serving you!\n\nCall or text us anytime at 843-826-6708\n\n- The Soakd Team\nsoakdcharleston.com`
+                    subject: "We Received Your Request — Soakd Pressure Washing",
+                    text: `Hi ${name}!\n\nThanks for reaching out to Soakd Pressure Washing! We received your request and will be calling or texting you within 10 minutes.\n\nWe look forward to serving you!\n\nCall or text us anytime at 843-826-6708\n\n- The Soakd Team\nsoakdcharleston.com`
                 })
             });
 

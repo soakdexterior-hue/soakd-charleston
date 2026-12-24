@@ -18,7 +18,7 @@ export default function SoftWashing() {
   return (
     <>
       <SEO
-        title="Soft Washing Services Charleston SC | Soakd"
+        title="Soft Washing Services Charleston SC | Soakd Pressure Washing"
         description="Safe soft washing services in Charleston SC. Gentle on your home, tough on dirt. Serving the Lowcountry. Call 843-826-6708."
         canonical="/soft-washing"
       />

@@ -97,9 +97,9 @@ export default function MediaGallery() {
                 </button>
                 <figcaption
                   className="mt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground truncate"
-                  title={`${titleOf(item)} · Soakd Charleston`}
+                  title={`${titleOf(item)} · Soakd Pressure Washing`}
                 >
-                  {titleOf(item)} <span className="text-muted-foreground/60">· Soakd Charleston</span>
+                  {titleOf(item)} <span className="text-muted-foreground/60">· Soakd Pressure Washing</span>
                 </figcaption>
               </motion.figure>
             ))}

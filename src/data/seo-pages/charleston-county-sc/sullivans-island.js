@@ -19,7 +19,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/sullivans-island.jpg',
 
-  metaTitle: "Premium Window Cleaning in Sullivan's Island, SC | Soakd",
+  metaTitle: "Premium Window Cleaning in Sullivan's Island, SC | Soakd Pressure Washing",
   metaDescription:
     "Soakd offers premium window cleaning in Sullivan's Island, SC for clearer glass and detailed coastal home care. Schedule service. Call Now!",
 

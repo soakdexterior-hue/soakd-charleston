@@ -8,11 +8,11 @@ import { GOOGLE_BUSINESS } from '@/data/business';
 const HOME_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "name": "Soakd Window Cleaning",
+  "name": "Soakd Pressure Washing",
   "telephone": "843-826-6708",
   "url": "https://soakdcharleston.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Charleston", "addressRegion": "SC", "addressCountry": "US" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "200" }
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": String(GOOGLE_BUSINESS.reviewCount) }
 };
 
 const TRUCK_IMG     = "https://media.base44.com/images/public/69bdabf65e992908c9993001/3227f4cb6_Soakdtruck2.png";
@@ -52,10 +52,11 @@ const WHY_US = [
   { title: 'Locally Owned',            desc: 'Your neighbors — not a franchise. We care about this community.' },
 ];
 
+// Word-for-word reviews from the Google listing. Never paraphrase or invent one.
 const REVIEWS = [
-  { name: 'Terry Jarocki',   location: 'Charleston',     text: 'Very professional, friendly, and thorough. I highly recommend this company. My windows have never looked better!' },
-  { name: 'Dennis Brooks',   location: 'James Island',   text: 'Best results of any outside window cleaning EVER and I have lived here 26 years. Professional, prompt and would never use another company.' },
-  { name: 'Ted Skinner',     location: 'West Ashley',    text: 'These guys are amazing. My neighbor liked the clean house so much she also had a great experience. Stop procrastinating and give them a call.' },
+  { name: "Dorothy Mohamed", text: "I want to give a big thank you to Soakd for doing such a wonderful job pressure washing my house! They were professional, friendly, and easy to work with from start to finish. My house looks great, and I couldn’t be happier with the results. I highly recommend Soakd to anyone looking for quality service!" },
+  { name: "Denis Brooks", text: "Best results of any outside window cleaning EVER and I have lived here 26 years. Professional, prompt and would never use another company……by the way my home is 3 stories." },
+  { name: "Ted Skinner", text: "These guys are a force of nature and took my home from the mildew to shine in a day. Very polite and did my neighbors house and driveway after getting jealous of mine." },
 ];
 
 // Staggered reveal hook
@@ -93,8 +94,8 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Charleston Window Cleaning & Pressure Washing"
-        description="Charleston Window Cleaning & Pressure Washing"
+        title="Soakd Pressure Washing | Charleston Pressure & Window Cleaning"
+        description="Soakd Pressure Washing provides pressure washing, soft washing, window cleaning and gutter cleaning in Charleston, SC and the Lowcountry. Call 843-826-6708."
         canonical="/"
         schema={HOME_SCHEMA}
       />
@@ -118,10 +119,10 @@ export default function Home() {
               Serving Charleston &amp; Surrounding Areas
             </div>
             <h1 className="text-5xl md:text-6xl font-extrabold text-white leading-[1.05] mb-4">
-              Charleston Window Cleaning &amp; Pressure Washing
+              Charleston Pressure Washing &amp; Window Cleaning
             </h1>
             <p className="text-white/80 text-base md:text-lg leading-relaxed mb-8 max-w-lg">
-              Professional window cleaning, soft washing &amp; pressure washing for homes across the Lowcountry.
+              Professional pressure washing, soft washing &amp; window cleaning for homes across the Lowcountry.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 mb-10">
               <Link to="/contact">
@@ -267,7 +268,7 @@ export default function Home() {
               <div key={r.name} className="bg-white/5 border border-white/10 rounded-2xl p-6">
                 <div className="flex gap-0.5 mb-4">{[1,2,3,4,5].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}</div>
                 <p className="text-white/75 text-sm leading-relaxed mb-4">"{r.text}"</p>
-                <p className="text-white/40 text-xs">— {r.name}, {r.location}</p>
+                <p className="text-white/40 text-xs">— {r.name}, Google Review</p>
               </div>
             ))}
           </StaggerGrid>

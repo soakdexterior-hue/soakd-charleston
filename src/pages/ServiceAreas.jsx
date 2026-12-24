@@ -42,7 +42,7 @@ export default function ServiceAreas() {
   return (
     <>
       <SEOHead
-        title="Professional Window Cleaning in South Carolina | Soakd"
+        title="Professional Window Cleaning in South Carolina | Soakd Pressure Washing"
         description="Soakd provides professional window cleaning in South Carolina with detailed service and flexible scheduling. Get cleaner, clearer windows. Call Now!"
         canonical="/service-areas"
         geoRegion="US-SC"

@@ -16,7 +16,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/charleston.jpg',
 
-  metaTitle: 'Exceptional Window Cleaning in Charleston, SC | Soakd',
+  metaTitle: 'Exceptional Window Cleaning in Charleston, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers exceptional window cleaning in Charleston, SC with detailed care for clearer glass and well-kept homes. Schedule service. Call Now!',
 

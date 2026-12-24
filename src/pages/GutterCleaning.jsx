@@ -26,7 +26,7 @@ export default function GutterCleaning() {
   return (
     <>
       <SEO
-        title="Gutter Cleaning Charleston SC | Soakd"
+        title="Gutter Cleaning Charleston SC | Soakd Pressure Washing"
         description="Professional gutter cleaning in Charleston & Summerville SC. Protect your home today. Free quote at 843-826-6708."
         canonical="/gutter-cleaning"
       />

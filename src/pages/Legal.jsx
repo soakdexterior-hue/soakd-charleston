@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Phone, Globe, CheckCircle, ChevronDown } from 'lucide-react';
+import SEO from '../components/shared/SEO';
 
 const BRAND = '#1a4f7a';
 const BRAND_LIGHT = '#e8f4fd';
@@ -15,11 +16,16 @@ export default function Legal() {
 
   return (
     <div className="min-h-screen bg-white font-sans">
+      <SEO
+        title="Privacy Policy & Terms | Soakd Pressure Washing"
+        description="Privacy policy, terms of service and text message consent for Soakd Pressure Washing in Charleston, SC. Questions? Call 843-826-6708."
+        canonical="/legal"
+      />
 
       {/* Header */}
       <header style={{ backgroundColor: BRAND }} className="py-6 px-6 text-center">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-3xl font-extrabold text-white tracking-tight">Soak'd Exteriors</h1>
+          <h1 className="text-3xl font-extrabold text-white tracking-tight">Soakd Pressure Washing</h1>
           <p className="text-blue-200 text-sm mt-1">Professional Exterior Cleaning · Charleston, SC</p>
           <div className="flex justify-center gap-6 mt-4 text-sm text-blue-200">
             <a href="https://soakdcharleston.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:text-white transition-colors">
@@ -65,7 +71,7 @@ export default function Legal() {
 
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">1. Information We Collect</h3>
-                <p>Soak'd Exteriors collects the following personal information when you contact us or submit a form on our website:</p>
+                <p>Soakd Pressure Washing collects the following personal information when you contact us or submit a form on our website:</p>
                 <ul className="mt-2 space-y-1 ml-4 list-disc text-sm">
                   <li>Full name</li>
                   <li>Phone number</li>
@@ -87,7 +93,7 @@ export default function Legal() {
 
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">3. SMS and Email Marketing</h3>
-                <p>By submitting your contact information through our website or opt-in form, you consent to receive text messages (SMS) and emails from Soak'd Exteriors. Message and data rates may apply. You may opt out of SMS communications at any time by replying <strong>STOP</strong> to any text message. You may unsubscribe from email communications at any time by clicking the unsubscribe link in any email.</p>
+                <p>By submitting your contact information through our website or opt-in form, you consent to receive text messages (SMS) and emails from Soakd Pressure Washing. Message and data rates may apply. You may opt out of SMS communications at any time by replying <strong>STOP</strong> to any text message. You may unsubscribe from email communications at any time by clicking the unsubscribe link in any email.</p>
               </div>
 
               <div>
@@ -121,7 +127,7 @@ export default function Legal() {
 
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">1. Services</h3>
-                <p>Soak'd Exteriors provides professional exterior cleaning services in Charleston, SC and surrounding areas, including but not limited to window cleaning, pressure washing, soft washing, roof cleaning, and gutter cleaning. All services are subject to availability and scheduling.</p>
+                <p>Soakd Pressure Washing provides professional exterior cleaning services in Charleston, SC and surrounding areas, including but not limited to window cleaning, pressure washing, soft washing, roof cleaning, and gutter cleaning. All services are subject to availability and scheduling.</p>
               </div>
 
               <div>
@@ -141,7 +147,7 @@ export default function Legal() {
 
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">5. Customer Responsibilities</h3>
-                <p>Customers are responsible for ensuring safe and reasonable access to the areas to be serviced, including clearing vehicles, furniture, or obstacles as necessary. Soak'd Exteriors is not responsible for pre-existing damage to surfaces, structures, or materials.</p>
+                <p>Customers are responsible for ensuring safe and reasonable access to the areas to be serviced, including clearing vehicles, furniture, or obstacles as necessary. Soakd Pressure Washing is not responsible for pre-existing damage to surfaces, structures, or materials.</p>
               </div>
 
               <div>
@@ -151,12 +157,12 @@ export default function Legal() {
 
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">7. SMS and Text Message Consent</h3>
-                <p>By submitting your contact information through our website, contact form, or any other intake method, you expressly consent to receive text messages (SMS) and phone calls from Soak'd Exteriors for informational, scheduling, and promotional purposes. You may opt out at any time by replying <strong>STOP</strong> to any SMS message or by contacting us directly. Message and data rates may apply.</p>
+                <p>By submitting your contact information through our website, contact form, or any other intake method, you expressly consent to receive text messages (SMS) and phone calls from Soakd Pressure Washing for informational, scheduling, and promotional purposes. You may opt out at any time by replying <strong>STOP</strong> to any SMS message or by contacting us directly. Message and data rates may apply.</p>
               </div>
 
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">8. Limitation of Liability</h3>
-                <p>Soak'd Exteriors shall not be liable for any indirect, incidental, or consequential damages arising from the use of our services. Our total liability to any customer shall not exceed the amount paid for the specific service in question.</p>
+                <p>Soakd Pressure Washing shall not be liable for any indirect, incidental, or consequential damages arising from the use of our services. Our total liability to any customer shall not exceed the amount paid for the specific service in question.</p>
               </div>
 
               <div>
@@ -251,7 +257,7 @@ export default function Legal() {
                         className="mt-0.5 w-4 h-4 shrink-0 accent-blue-700"
                       />
                       <span className="text-sm text-gray-700 leading-relaxed">
-                        By submitting this form, you authorize <strong>Soak'd Exteriors</strong> to contact you via text message or phone call for informational and promotional purposes. Message and data rates may apply. Reply <strong>STOP</strong> to opt out at any time.
+                        By submitting this form, you authorize <strong>Soakd Pressure Washing</strong> to contact you via text message or phone call for informational and promotional purposes. Message and data rates may apply. Reply <strong>STOP</strong> to opt out at any time.
                       </span>
                     </label>
                   </div>
@@ -281,7 +287,7 @@ export default function Legal() {
 
       {/* Footer */}
       <footer className="mt-16 border-t border-gray-200 py-8 text-center text-sm text-gray-500" style={{ backgroundColor: BRAND_LIGHT }}>
-        <p className="font-semibold text-gray-700 mb-1">Soak'd Exteriors · Charleston, SC</p>
+        <p className="font-semibold text-gray-700 mb-1">Soakd Pressure Washing · Charleston, SC</p>
         <div className="flex justify-center gap-6 mt-2">
           <a href="https://soakdcharleston.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:underline" style={{ color: BRAND }}>
             <Globe className="w-4 h-4" /> soakdcharleston.com
@@ -290,7 +296,7 @@ export default function Legal() {
             <Phone className="w-4 h-4" /> 843-826-6708
           </a>
         </div>
-        <p className="mt-3 text-xs text-gray-400">© 2025 Soak'd Exteriors. All rights reserved.</p>
+        <p className="mt-3 text-xs text-gray-400">© 2025 Soakd Pressure Washing. All rights reserved.</p>
       </footer>
 
     </div>

@@ -15,7 +15,7 @@ export default {
   // Image path mirrors the page URL.
   cardImage: '/images/service-areas/beaufort-county-sc.jpg',
 
-  metaTitle: 'Reliable Window Cleaning in Beaufort County, SC | Soakd',
+  metaTitle: 'Reliable Window Cleaning in Beaufort County, SC | Soakd Pressure Washing',
   metaDescription:
     'Soakd offers reliable window cleaning in Beaufort County, SC with detailed care for clearer glass and maintained homes. Schedule service. Call Now!',
 

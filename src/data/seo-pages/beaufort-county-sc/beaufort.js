@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { IMAGES, JOB_PHOTOS } from '../../media.js';
 
 /**
  * Beaufort, SC — city page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Careful with the old, thorough with the rest',
       subheading: 'How we approach the materials you find in Beaufort.',
-      image: WINDOW_CLEANING.dividedLightHistoric,
-      imageAlt: 'Technician cleaning small divided panes on a shuttered historic house',
+      image: JOB_PHOTOS.crewWindowGraniteBuilding,
+      imageAlt: 'Soakd technician squeegeeing a tall window from the sidewalk',
       items: [
         {
           title: 'Porches and painted wood',
@@ -58,8 +58,8 @@ export default {
       eyebrow: 'Beaufort conditions',
       heading: 'Moss, river air and deep shade',
       subheading: 'What wears on a house along the Beaufort River.',
-      image: WINDOW_CLEANING.ladderHistoricRiverHome,
-      imageAlt: 'Technician on a ladder at the upper windows of a porch-fronted home',
+      image: IMAGES.windowCleaningCrew,
+      imageAlt: 'Soakd technician cleaning a window in an old brick building',
       items: [
         {
           title: 'Spanish moss and oak litter',

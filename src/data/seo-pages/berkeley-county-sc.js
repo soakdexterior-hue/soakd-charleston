@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../media.js';
+import { JOB_PHOTOS } from '../media.js';
 
 /**
  * Berkeley County, SC — county page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Driveways, siding, windows and gutters',
       subheading: 'The jobs Berkeley County homes call for most.',
-      image: WINDOW_CLEANING.slidingDoor,
-      imageAlt: 'Technician cleaning an exterior sliding glass door',
+      image: JOB_PHOTOS.surfaceCleanerCommercialWalk,
+      imageAlt: 'Soakd technician cleaning a commercial sidewalk with a surface cleaner',
       items: [
         {
           title: 'Concrete driveways and patios',
@@ -54,8 +54,8 @@ export default {
       eyebrow: 'Around the county',
       heading: 'New streets, older streets and the lake',
       subheading: 'What we would look at first in each.',
-      image: WINDOW_CLEANING.interiorSqueegee,
-      imageAlt: 'Technician cleaning a large picture window from inside',
+      image: JOB_PHOTOS.crewWashingBoardAndBatten,
+      imageAlt: 'Soakd technician washing a white board-and-batten building',
       items: [
         {
           title: 'Goose Creek and Hanahan',

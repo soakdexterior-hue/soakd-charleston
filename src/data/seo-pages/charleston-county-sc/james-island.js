@@ -1,4 +1,4 @@
-import { IMAGES } from '../../media.js';
+import { IMAGES, JOB_PHOTOS } from '../../media.js';
 
 /**
  * James Island, SC — city page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Built around shade and moisture',
       subheading: 'The services James Island homes tend to need most.',
-      image: IMAGES.teamWalking,
-      imageAlt: 'Soakd crew walking under live oaks hung with Spanish moss',
+      image: JOB_PHOTOS.jamesIslandNavyHome,
+      imageAlt: 'Navy raised home with white trim and a screened porch on James Island',
       items: [
         {
           title: 'Green siding',

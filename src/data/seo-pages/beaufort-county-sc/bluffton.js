@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { IMAGES, JOB_PHOTOS } from '../../media.js';
 
 /**
  * Bluffton, SC — city page.
@@ -34,8 +34,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'For the porch in Old Town and the driveway off 170',
       subheading: 'Pick what you need, or have the whole exterior done.',
-      image: WINDOW_CLEANING.screenRinseBackyard,
-      imageAlt: 'Technician rinsing window screens on a lawn under pine trees',
+      image: JOB_PHOTOS.crewThumbsUpHouseWash,
+      imageAlt: 'Soakd crew member giving a thumbs up while a teammate washes a raised home',
       items: [
         {
           title: 'Driveways and lanais',
@@ -55,8 +55,8 @@ export default {
       eyebrow: 'Bluffton conditions',
       heading: 'What gets on a Bluffton house',
       subheading: 'River humidity on one side, building sites on the other.',
-      image: WINDOW_CLEANING.familyKitchenDoor,
-      imageAlt: 'Technician wiping smudges off a glass kitchen door while a dog watches',
+      image: IMAGES.doubleCleaning,
+      imageAlt: 'White two-story home with a picket fence and a shaded gravel drive',
       items: [
         {
           title: 'Building dust',

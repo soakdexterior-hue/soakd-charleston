@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { IMAGES, JOB_PHOTOS } from '../../media.js';
 
 /**
  * Hilton Head Island, SC — city page.
@@ -34,8 +34,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'For owners who live here and owners who don’t',
       subheading: 'Exterior care for homes, villas and rentals.',
-      image: WINDOW_CLEANING.oceanViewPictureWindow,
-      imageAlt: 'Technician cleaning floor-to-ceiling glass that looks out on the dunes',
+      image: JOB_PHOTOS.softWashShinglesClose,
+      imageAlt: 'Soakd technician washing painted shingle siding, seen from behind',
       items: [
         {
           title: 'Walks and driveways',
@@ -59,8 +59,8 @@ export default {
       eyebrow: 'Hilton Head conditions',
       heading: 'Gates, managers and guests',
       subheading: 'The logistics matter as much as the cleaning.',
-      image: WINDOW_CLEANING.saltFilmBeachHouse,
-      imageAlt: 'Technician wiping salt film off the windows of a beach house on pilings',
+      image: IMAGES.waterFedPole,
+      imageAlt: 'Soakd technician cleaning a tall arched window with a water-fed pole',
       items: [
         {
           title: 'Gated communities',

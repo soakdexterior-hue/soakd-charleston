@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { JOB_PHOTOS } from '../../media.js';
 
 /**
  * Seabrook Island, SC — city page.
@@ -34,8 +34,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Clean the house, keep the setting',
       subheading: 'Low-pressure work that respects wood siding and the woods around it.',
-      image: WINDOW_CLEANING.screenScrub,
-      imageAlt: 'Technician scrubbing a window screen on a waterfront porch',
+      image: JOB_PHOTOS.seabrookIslandRaisedHome,
+      imageAlt: 'Soakd work truck parked outside a raised white home under live oaks on Seabrook Island',
       items: [
         {
           title: 'Stained and painted wood siding',
@@ -55,8 +55,8 @@ export default {
       eyebrow: 'Seabrook conditions',
       heading: 'Behind the gate and under the trees',
       subheading: 'A little planning saves everyone a trip.',
-      image: WINDOW_CLEANING.interiorMarshView,
-      imageAlt: 'Technician cleaning an interior window that looks out on the marsh',
+      image: JOB_PHOTOS.liveOakWoodHomeWash,
+      imageAlt: 'Soakd technician washing a tall wood-sided home shaded by oaks and palmettos',
       items: [
         {
           title: 'Gate access',

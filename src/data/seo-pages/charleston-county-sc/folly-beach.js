@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { JOB_PHOTOS } from '../../media.js';
 
 /**
  * Folly Beach, SC — city page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Top to bottom on a raised house',
       subheading: 'Including the parts guests notice.',
-      image: WINDOW_CLEANING.patioSlidingDoor,
-      imageAlt: 'Technician cleaning an exterior sliding glass door',
+      image: JOB_PHOTOS.bluePorchHomeWash,
+      imageAlt: 'Soakd technician washing a blue two-story house with screened porches',
       items: [
         {
           title: 'Ocean-side glass',
@@ -58,8 +58,8 @@ export default {
       eyebrow: 'Folly Beach conditions',
       heading: 'Rentals, year-round homes and salt',
       subheading: 'The calendar matters as much as the weather.',
-      image: WINDOW_CLEANING.livingRoomInterior,
-      imageAlt: 'Technician cleaning a living room window from inside',
+      image: JOB_PHOTOS.squeegeeSoapyWindow,
+      imageAlt: 'Soakd technician pulling a squeegee across a soapy window',
       items: [
         {
           title: 'Between guests',

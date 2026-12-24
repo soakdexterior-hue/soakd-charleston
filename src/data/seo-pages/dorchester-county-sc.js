@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../media.js';
+import { JOB_PHOTOS } from '../media.js';
 
 /**
  * Dorchester County, SC — county page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Made for life under the pines',
       subheading: 'Where we would start on most Dorchester County homes.',
-      image: WINDOW_CLEANING.sunroom,
-      imageAlt: 'Technician cleaning sunroom glass',
+      image: JOB_PHOTOS.dorchesterCountyTallWindow,
+      imageAlt: 'Soakd technician on a ladder cleaning a tall interior window in a Dorchester County home',
       items: [
         {
           title: 'Gutters and downspouts',
@@ -58,8 +58,8 @@ export default {
       eyebrow: 'Around the county',
       heading: 'Old Summerville, new Summerville and farther out',
       subheading: 'One county, a few different kinds of house.',
-      image: WINDOW_CLEANING.kitchenInterior,
-      imageAlt: 'Technician cleaning a kitchen window from inside',
+      image: JOB_PHOTOS.dorchesterCountyKitchenWindows,
+      imageAlt: 'Kitchen windows being cleaned from outside at a Dorchester County home',
       items: [
         {
           title: 'Historic Summerville',

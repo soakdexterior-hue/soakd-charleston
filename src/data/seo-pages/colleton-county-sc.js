@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../media.js';
+import { IMAGES, JOB_PHOTOS } from '../media.js';
 
 /**
  * Colleton County, SC — county page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Homes, storefronts and everything on the property',
       subheading: 'List it all once and get one price.',
-      image: WINDOW_CLEANING.storefront,
-      imageAlt: 'Technician cleaning a street-level storefront window',
+      image: JOB_PHOTOS.brushOnWetGlass,
+      imageAlt: 'Water-fed brush scrubbing a wet window, seen from inside',
       items: [
         {
           title: 'Houses and porches',
@@ -54,8 +54,8 @@ export default {
       eyebrow: 'Around the county',
       heading: 'Inland, marsh and beach',
       subheading: 'Same county, very different wear.',
-      image: WINDOW_CLEANING.officeInterior,
-      imageAlt: 'Technician cleaning interior office glass',
+      image: IMAGES.roofWashing,
+      imageAlt: 'Soakd technician washing a standing-seam metal roof from above',
       items: [
         {
           title: 'Walterboro',

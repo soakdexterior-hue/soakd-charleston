@@ -1,4 +1,4 @@
-import { IMAGES } from '../../media.js';
+import { JOB_PHOTOS } from '../../media.js';
 
 /**
  * Mount Pleasant, SC — city page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'One crew for the whole outside of the house',
       subheading: 'Book one service or have it all done in the same visit.',
-      image: IMAGES.doubleCleaning,
-      imageAlt: 'White two-story home with a picket fence and a shaded gravel drive',
+      image: JOB_PHOTOS.mountPleasantWhiteHomeStairs,
+      imageAlt: 'Soakd technician carrying a hose up the front stairs of a white Mount Pleasant home',
       items: [
         {
           title: 'Driveways and sidewalks',
@@ -58,8 +58,8 @@ export default {
       eyebrow: 'Mount Pleasant homes',
       heading: 'What the job looks like east of the Cooper',
       subheading: 'And what two neighbors had to say.',
-      image: IMAGES.waterFedPole,
-      imageAlt: 'Soakd technician cleaning a tall arched window with a water-fed pole',
+      image: JOB_PHOTOS.mountPleasantStuccoEntry,
+      imageAlt: 'Soakd technician on a ladder beside the front door of a stucco Mount Pleasant home',
       items: [
         {
           title: 'Old Village',

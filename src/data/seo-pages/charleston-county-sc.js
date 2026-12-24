@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../media.js';
+import { JOB_PHOTOS } from '../media.js';
 
 /**
  * Charleston County, SC — county page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'Our services',
       heading: 'What we do in every corner of the county',
       subheading: 'Five services, matched to the surface in front of us.',
-      image: WINDOW_CLEANING.twoTechsExterior,
-      imageAlt: 'Two technicians cleaning exterior windows',
+      image: JOB_PHOTOS.johnsIslandBrickHome,
+      imageAlt: 'Brick home with a cobbled motor court in Charleston County',
       items: [
         {
           title: 'Pressure washing',
@@ -58,8 +58,8 @@ export default {
       eyebrow: 'County conditions',
       heading: 'Three kinds of dirty in one county',
       subheading: 'Which one sounds like your house?',
-      image: WINDOW_CLEANING.ladderSecondStorey,
-      imageAlt: 'Technician on a ladder cleaning a second-story window',
+      image: JOB_PHOTOS.mountPleasantRaisedHome,
+      imageAlt: 'Pale aqua raised home with double porches in Mount Pleasant',
       items: [
         {
           title: 'Salt: the barrier islands',

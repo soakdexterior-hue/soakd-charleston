@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../media.js';
+import { IMAGES } from '../media.js';
 
 /**
  * Beaufort County, SC — county page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Make one visit count',
       subheading: 'A full exterior service, in the order we would do it.',
-      image: WINDOW_CLEANING.waterFedPoleExterior,
-      imageAlt: 'Water-fed pole reaching the upper windows of a home',
+      image: IMAGES.teamWalking,
+      imageAlt: 'Soakd crew walking under live oaks hung with Spanish moss',
       items: [
         {
           title: 'First, gutters and roof',
@@ -58,8 +58,8 @@ export default {
       eyebrow: 'Around the county',
       heading: 'Three towns, three sets of priorities',
       subheading: 'Pick yours for the details.',
-      image: WINDOW_CLEANING.highRiseExterior,
-      imageAlt: 'Technician cleaning balcony glass from outside',
+      image: IMAGES.porchWashing,
+      imageAlt: 'Soakd technician cleaning a porch wall and windows',
       items: [
         {
           title: 'Beaufort',

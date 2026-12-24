@@ -1,4 +1,4 @@
-import { IMAGES, WINDOW_CLEANING } from '../../media.js';
+import { IMAGES, JOB_PHOTOS } from '../../media.js';
 
 /**
  * Daniel Island, SC — city page.
@@ -54,8 +54,8 @@ export default {
       eyebrow: 'Daniel Island conditions',
       heading: 'Planned neighborhoods, river air',
       subheading: 'Newer homes still get dirty. They just show it differently.',
-      image: WINDOW_CLEANING.conservatorySqueegee,
-      imageAlt: 'Technician cleaning the windows of a glass-walled room',
+      image: JOB_PHOTOS.crewLadderDeck,
+      imageAlt: 'Two Soakd technicians carrying a ladder across the deck of a white shingle home',
       items: [
         {
           title: 'Association standards',

@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { JOB_PHOTOS } from '../../media.js';
 
 /**
  * Isle of Palms, SC — city page.
@@ -34,8 +34,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'The view, the pool deck and the walk up',
       subheading: 'What guests and neighbors see first.',
-      image: WINDOW_CLEANING.poleElevatedHome,
-      imageAlt: 'Technician using a water-fed pole on the upper windows of a raised home',
+      image: JOB_PHOTOS.isleOfPalmsBeachHouse,
+      imageAlt: 'Raised beach house on Isle of Palms seen from its dune walkover, with a ladder set on the porch',
       items: [
         {
           title: 'Ocean-facing windows and doors',
@@ -59,8 +59,8 @@ export default {
       eyebrow: 'Isle of Palms conditions',
       heading: 'Beachfront, Wild Dunes or back-island',
       subheading: 'Where you are on the island changes how often you need us.',
-      image: WINDOW_CLEANING.oceanfrontSlidingDoor,
-      imageAlt: 'Technician cleaning a sliding glass door that opens onto an oceanfront deck',
+      image: JOB_PHOTOS.waterFedPoleUpperWindows,
+      imageAlt: 'Soakd technician cleaning second-story windows with a water-fed pole',
       items: [
         {
           title: 'Front row',

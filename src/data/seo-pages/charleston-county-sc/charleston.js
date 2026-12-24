@@ -1,4 +1,4 @@
-import { IMAGES } from '../../media.js';
+import { JOB_PHOTOS } from '../../media.js';
 
 /**
  * Charleston, SC — city page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Old houses need a lighter hand',
       subheading: 'The surface decides the method, not the other way around.',
-      image: IMAGES.windowCleaningCrew,
-      imageAlt: 'Soakd technician cleaning a window in an old brick building from a cobbled street',
+      image: JOB_PHOTOS.stuccoMultipaneWindows,
+      imageAlt: 'Soakd technician scrubbing old multi-pane windows on a stucco building',
       items: [
         {
           title: 'Stucco, painted wood and piazzas',
@@ -58,8 +58,8 @@ export default {
       eyebrow: 'On the peninsula and across the Ashley',
       heading: 'Two very different places to clean a house',
       subheading: 'Same humidity, different problems.',
-      image: IMAGES.roofWashing,
-      imageAlt: 'Soakd technician washing a standing-seam metal roof from above',
+      image: JOB_PHOTOS.charlestonHymansStorefrontWindows,
+      imageAlt: "Soakd technician on a ladder squeegeeing the front windows at Hyman's Seafood in downtown Charleston",
       items: [
         {
           title: 'Tight side yards downtown',

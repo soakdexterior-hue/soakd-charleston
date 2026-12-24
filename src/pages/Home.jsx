@@ -5,20 +5,17 @@ import { Button } from "@/components/ui/button";
 import SEO from '../components/shared/SEO';
 import { websiteSchema, localBusinessSchema } from '@/components/seo/SEOHead';
 import { GOOGLE_BUSINESS } from '@/data/business';
+import { JOB_PHOTOS } from '@/data/media';
 import { pickReviews } from '@/data/reviews';
 
 const HOME_SCHEMA = [websiteSchema, localBusinessSchema];
 
 const TRUCK_IMG     = "https://media.base44.com/images/public/69bdabf65e992908c9993001/3227f4cb6_Soakdtruck2.png";
 
-const VIDEOS = [
-  "https://media.base44.com/videos/public/69bdabf65e992908c9993001/0d47be3ae_soakdadinstavid.mp4",
-  "https://media.base44.com/videos/public/69bdabf65e992908c9993001/736410095_AdClips-Clip14.mp4",
-  "https://media.base44.com/videos/public/69bdabf65e992908c9993001/b3a6db30e_AdClips-Clip28.mp4",
-  "https://media.base44.com/videos/public/69bdabf65e992908c9993001/a03a673f4_AdClips-Clip13.mp4",
-  "https://media.base44.com/videos/public/69bdabf65e992908c9993001/f4cb50f1c_AdClips-Clip10.mp4",
-  "https://media.base44.com/videos/public/69bdabf65e992908c9993001/192cd1d1a_AdClips-Clip2.mp4",
-];
+// Web-sized copies (the originals on the Base44 CDN are 4K, 27 to 40 MB each).
+const HERO_VIDEO = '/videos/home-hero.mp4';
+const HERO_POSTER = '/images/home-hero-poster.webp';
+const CLIP_VIDEOS = ['/videos/clip-28.mp4', '/videos/clip-13.mp4', '/videos/clip-10.mp4'];
 const TEAM_IMG      = "https://media.base44.com/images/public/69bdabf65e992908c9993001/0aa3f1106_Soakdteamwalking.jpg";
 const WATERFED_IMG  = "https://media.base44.com/images/public/69bdabf65e992908c9993001/5c61a750a_waterfedpolepic.jpg";
 const SOAP_IMG      = "https://media.base44.com/images/public/69bdabf65e992908c9993001/91ca4afcd_soappic.jpg";
@@ -98,7 +95,7 @@ export default function Home() {
       <section className="relative bg-[#0f1e3d] overflow-hidden" style={{ minHeight: '100vh' }}>
         {/* Background video */}
         <div className="absolute inset-0">
-          <video src={VIDEOS[0]} autoPlay muted loop playsInline className="w-full h-full object-cover" style={{ opacity: 0.80 }} />
+          <video src={HERO_VIDEO} poster={HERO_POSTER} autoPlay muted loop playsInline className="w-full h-full object-cover" style={{ opacity: 0.80 }} />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(15,30,61,0) 0%, rgba(15,30,61,0.4) 65%, rgba(15,30,61,0.8) 100%)' }} />
         </div>
 
@@ -208,7 +205,7 @@ export default function Home() {
       <section className="bg-[#0c1830] py-10 border-t border-white/10">
         <div className="max-w-5xl mx-auto px-6">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[VIDEOS[2], VIDEOS[3], VIDEOS[4]].map((src, i) => (
+            {CLIP_VIDEOS.map((src, i) => (
               <video key={i} src={src} autoPlay muted loop playsInline className="w-full rounded-2xl object-cover max-h-64" />
             ))}
           </div>
@@ -236,7 +233,7 @@ export default function Home() {
       <section className="bg-[#0f1e3d] border-t border-white/10">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2">
           <div className="h-72 md:h-auto overflow-hidden">
-            <img src={TRUCK_IMG} alt="Soakd truck on site" className="w-full h-full object-cover" />
+            <img src={JOB_PHOTOS.mountPleasantStuccoEntry} alt="Soakd technician on a ladder beside the front door of a stucco Mount Pleasant home" className="w-full h-full object-cover" />
           </div>
           <div className="py-16 px-8 md:px-12">
             <p className="text-white/40 text-xs font-semibold tracking-widest uppercase mb-2">Why Choose Soakd</p>

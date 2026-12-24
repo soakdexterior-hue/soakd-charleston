@@ -35,6 +35,50 @@ export const IMAGES = {
 };
 
 /**
+ * Soakd's own job photos, WebP, served from public/images/jobs/. Everything is
+ * a 4:3 crop except the *Portrait entry (4:5, for the soft washing page).
+ *
+ * Keys that start with a place name were taken there (checked against the
+ * photo's GPS, or the building is recognisable). The rest have no confirmed
+ * location: keep their alt text free of place names. Location data has been
+ * stripped from the published files, and house numbers blurred or cropped out.
+ */
+const JOB_BASE = '/images/jobs';
+
+export const JOB_PHOTOS = {
+  // Place confirmed
+  charlestonHymansStorefrontWindows: `${JOB_BASE}/charleston-hymans-storefront-windows.webp`,
+  dorchesterCountyKitchenWindows: `${JOB_BASE}/dorchester-county-kitchen-windows.webp`,
+  dorchesterCountyTallWindow: `${JOB_BASE}/dorchester-county-tall-window.webp`,
+  isleOfPalmsBeachHouse: `${JOB_BASE}/isle-of-palms-beach-house.webp`,
+  jamesIslandNavyHome: `${JOB_BASE}/james-island-navy-home.webp`,
+  johnsIslandBrickHome: `${JOB_BASE}/johns-island-brick-home.webp`,
+  johnsIslandCrewTruck: `${JOB_BASE}/johns-island-crew-truck.webp`,
+  mountPleasantRaisedHome: `${JOB_BASE}/mount-pleasant-raised-home.webp`,
+  mountPleasantStuccoEntry: `${JOB_BASE}/mount-pleasant-stucco-entry.webp`,
+  mountPleasantWhiteHomeStairs: `${JOB_BASE}/mount-pleasant-white-home-stairs.webp`,
+  seabrookIslandRaisedHome: `${JOB_BASE}/seabrook-island-raised-home.webp`,
+  sullivansIslandModernHome: `${JOB_BASE}/sullivans-island-modern-home.webp`,
+
+  // Place not confirmed
+  bluePorchHomeWash: `${JOB_BASE}/blue-porch-home-wash.webp`,
+  brushOnWetGlass: `${JOB_BASE}/brush-on-wet-glass.webp`,
+  crewLadderDeck: `${JOB_BASE}/crew-ladder-deck.webp`,
+  crewThumbsUpHouseWash: `${JOB_BASE}/crew-thumbs-up-house-wash.webp`,
+  crewWashingBoardAndBatten: `${JOB_BASE}/crew-washing-board-and-batten.webp`,
+  crewWindowGraniteBuilding: `${JOB_BASE}/crew-window-granite-building.webp`,
+  liveOakWoodHomeWash: `${JOB_BASE}/live-oak-wood-home-wash.webp`,
+  patioBeforeAfter: `${JOB_BASE}/patio-before-after.webp`,
+  softWashShingleHome: `${JOB_BASE}/soft-wash-shingle-home.webp`,
+  softWashShinglesClose: `${JOB_BASE}/soft-wash-shingles-close.webp`,
+  softWashShinglesPortrait: `${JOB_BASE}/soft-wash-shingles-portrait.webp`,
+  squeegeeSoapyWindow: `${JOB_BASE}/squeegee-soapy-window.webp`,
+  stuccoMultipaneWindows: `${JOB_BASE}/stucco-multipane-windows.webp`,
+  surfaceCleanerCommercialWalk: `${JOB_BASE}/surface-cleaner-commercial-walk.webp`,
+  waterFedPoleUpperWindows: `${JOB_BASE}/water-fed-pole-upper-windows.webp`,
+};
+
+/**
  * Window-cleaning action photography, 1200x900 (4:3) WebP, served from public/.
  * Sized for the Benefits/Why split sections, which render a 4:3 crop.
  *

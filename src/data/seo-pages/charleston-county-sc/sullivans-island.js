@@ -1,4 +1,4 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { JOB_PHOTOS } from '../../media.js';
 
 /**
  * Sullivan's Island, SC — city page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'Gentle methods for exposed homes',
       subheading: 'Low pressure on the house, higher pressure only on the hard stuff.',
-      image: WINDOW_CLEANING.sillTrackDetail,
-      imageAlt: 'Technician wiping a window sill and brushing out the track',
+      image: JOB_PHOTOS.sullivansIslandModernHome,
+      imageAlt: "Modern white home with tall glass doors on Sullivan's Island, ladder and tools set out",
       items: [
         {
           title: 'Painted and cedar siding',
@@ -54,8 +54,8 @@ export default {
       eyebrow: 'Sullivan’s Island conditions',
       heading: 'Salt, sand and thick greenery',
       subheading: 'A small island with a lot of exposure.',
-      image: WINDOW_CLEANING.elevatedBeachHouseSqueegee,
-      imageAlt: 'Technician cleaning exterior glass on a raised beach house',
+      image: JOB_PHOTOS.softWashShingleHome,
+      imageAlt: 'Soakd technician rinsing a shingle-sided home beside a palmetto',
       items: [
         {
           title: 'Salt on metal',

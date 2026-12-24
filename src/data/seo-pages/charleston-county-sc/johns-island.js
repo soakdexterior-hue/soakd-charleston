@@ -1,4 +1,4 @@
-import { IMAGES, WINDOW_CLEANING } from '../../media.js';
+import { IMAGES, JOB_PHOTOS } from '../../media.js';
 
 /**
  * Johns Island, SC — city page.
@@ -33,8 +33,8 @@ export default {
       eyebrow: 'What we clean',
       heading: 'For acreage and for new neighborhoods',
       subheading: 'Two kinds of property, two kinds of dirty.',
-      image: IMAGES.porchWashing,
-      imageAlt: 'Soakd technician cleaning a porch wall and windows',
+      image: JOB_PHOTOS.johnsIslandCrewTruck,
+      imageAlt: 'Soakd crew unloading ladders from the work truck outside a brick home',
       items: [
         {
           title: 'Long driveways and wide pads',
@@ -54,8 +54,8 @@ export default {
       eyebrow: 'Johns Island conditions',
       heading: 'Details that change the job out here',
       subheading: 'Worth mentioning when you call.',
-      image: WINDOW_CLEANING.ladderHomeExterior,
-      imageAlt: 'Technician on a ladder cleaning an upper window',
+      image: JOB_PHOTOS.patioBeforeAfter,
+      imageAlt: 'Before and after: a covered concrete patio green with moss, then clean the same evening',
       items: [
         {
           title: 'Orange stains from well water',

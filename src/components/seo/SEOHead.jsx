@@ -1,6 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
-import { BUSINESS, SITE_URL, GOOGLE_BUSINESS } from '@/data/business';
+import { BUSINESS, SITE_URL, GOOGLE_BUSINESS, FACEBOOK_URL } from '@/data/business';
 import { counties } from '@/data/serviceAreas';
 import { serviceBySlug, servicePath } from '@/data/services';
 import { stripLinks } from '@/components/seo-template/RichText';
@@ -99,7 +99,7 @@ export const localBusinessSchema = {
     name: `${c.name}, ${BUSINESS.state}`,
   })),
   hasMap: GOOGLE_BUSINESS.profileUrl,
-  sameAs: [GOOGLE_BUSINESS.profileUrl],
+  sameAs: [GOOGLE_BUSINESS.profileUrl, FACEBOOK_URL],
 };
 
 export const websiteSchema = {

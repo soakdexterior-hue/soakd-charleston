@@ -76,8 +76,8 @@ for (const page of seoPages) {
   for (const section of ['benefits', 'why']) {
     const s = copy[section];
     if (!s?.heading) err(page, `copy.${section}.heading missing`);
-    if (!Array.isArray(s?.items) || s.items.length !== 3) {
-      err(page, `copy.${section}.items must have exactly 3 bullets`);
+    if (!Array.isArray(s?.items) || ![3, 4].includes(s.items.length)) {
+      err(page, `copy.${section}.items must have 3 or 4 bullets`);
     }
   }
   if (!Array.isArray(copy.faq?.items) || copy.faq.items.length === 0) {

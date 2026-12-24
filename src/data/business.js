@@ -47,6 +47,9 @@ export const GOOGLE_BUSINESS = {
   rating: 5.0,
 };
 
+export const FACEBOOK_URL =
+  'https://www.facebook.com/p/Soakd-Window-Cleaning-61577295965487/';
+
 /**
  * GA4 Measurement ID ("G-XXXXXXXXXX"). Analytics stays off while this is empty —
  * see src/lib/analytics.js. Not a secret; it is visible on any site using GA4.

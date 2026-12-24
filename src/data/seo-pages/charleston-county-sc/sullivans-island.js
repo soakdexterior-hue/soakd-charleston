@@ -1,14 +1,11 @@
 import { WINDOW_CLEANING } from '../../media.js';
 
 /**
- * Sullivan's Island, SC — city page (Broad Stroke), nested under Charleston County.
- * November '26 batch: "Window Cleaning - Sullivan's Island, SC".
+ * Sullivan's Island, SC — city page.
  *
- * Copy is Karan's, verbatim. The internal home link sits in the hero
- * description; the external Sullivan's Island link opens the second Why bullet.
- *
- * Area photo: "Sullivan's Island viewed from Fort Moultrie" by Thomson200,
- * Wikimedia Commons, CC0 (no attribution required).
+ * Covers every exterior service, not only windows. Keep the copy specific to
+ * this place: if a paragraph would still be true with another town's name in it,
+ * rewrite it. No invented jobs, prices, statistics or reviews.
  */
 export default {
   type: 'city',
@@ -16,91 +13,90 @@ export default {
   parentPath: '/service-areas/charleston-county-sc',
   name: "Sullivan's Island, SC",
   geoPlacename: "Sullivan's Island",
-  // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/sullivans-island.jpg',
+  cardDescription: 'Old cottages, tall raised homes and salt air on every side.',
 
-  metaTitle: "Premium Window Cleaning in Sullivan's Island, SC | Soakd Pressure Washing",
+  metaTitle: 'Sullivan’s Island House Washing & Window Cleaning | Soakd',
   metaDescription:
-    "Soakd offers premium window cleaning in Sullivan's Island, SC for clearer glass and detailed coastal home care. Schedule service. Call Now!",
+    'Careful soft washing, window and roof cleaning for Sullivan’s Island cottages and raised homes. Locally owned and insured. Call 843-826-6708.',
 
   copy: {
     hero: {
-      headline: "Premium Window Cleaning in Sullivan's Island, SC",
+      headline: 'House Washing and Window Cleaning on Sullivan’s Island',
       subtext:
-        'Soakd provides premium window cleaning in Sullivan\'s Island, SC for homeowners seeking clearer coastal views and well-maintained windows. Salt residue, windblown sand, and everyday grime can affect glass throughout the property. <a href="https://soakdcharleston.com/" style="text-decoration: underline; display: inline">Soakd</a> offers detailed interior and exterior window care, including screens, tracks, and sills, helping homeowners maintain a cleaner appearance across their coastal residences.',
+        'Homes on Sullivan’s Island range from restored cottages near Fort Moultrie to tall new builds on pilings, and salt air reaches every one of them. We clean with low pressure and patience, because out here the finishes are often either very old or very expensive.',
       image: '/images/service-areas/charleston-county-sc/sullivans-island.jpg',
       imageAlt: "Sullivan's Island, SC homes and palmettos seen from Fort Moultrie",
       formTitle: "Get a Free Quote in Sullivan's Island",
     },
-
     benefits: {
-      heading: "Why Choose Soakd for Premium Window Cleaning in Sullivan's Island, SC?",
-      subheading: 'Detailed. Methodical. Dependable.',
+      eyebrow: 'What we clean',
+      heading: 'Gentle methods for exposed homes',
+      subheading: 'Low pressure on the house, higher pressure only on the hard stuff.',
       image: WINDOW_CLEANING.sillTrackDetail,
-      imageAlt: "Cleaning window sills and tracks on a Sullivan's Island SC home",
+      imageAlt: 'Technician wiping a window sill and brushing out the track',
       items: [
         {
-          title: 'Attention to Every Window Component',
-          text: 'Coastal residue can settle beyond the main glass surface, collecting along window tracks, screens, and sills. Soakd provides detailed cleaning that addresses these commonly overlooked components alongside interior and exterior panes, helping homeowners achieve a more complete refresh instead of leaving surrounding areas visibly affected by accumulated debris.',
+          title: 'Painted and cedar siding',
+          text: '[Soft washing](/soft-washing) clears mildew and salt from wood siding, shutters and porch ceilings without raising the grain or lifting paint.',
         },
         {
-          title: 'A Thoughtful Cleaning Process',
-          text: 'Different windows require different levels of attention depending on their accessibility, condition, and exposure to outdoor elements. Soakd approaches residential window care systematically, addressing visible buildup across the areas being serviced while considering the needs of each property, from frequently used living spaces to elevated exterior windows.',
+          title: 'Big glass and old glass',
+          text: 'Newer homes have walls of windows, and older ones have small wavy panes. Both are part of our [window cleaning](/window-cleaning), with screens, tracks and sills included.',
         },
         {
-          title: 'Consistent Care for Coastal Residences',
-          text: 'Maintaining windows across a coastal property can become demanding when salt-related residue and airborne debris accumulate at different rates. Soakd provides organized window cleaning that helps homeowners maintain a consistent appearance throughout the residence, reducing the need to tackle individual panes and surrounding components through repeated DIY cleaning sessions.',
+          title: 'Metal roofs and shingles',
+          text: 'Low-pressure [roof washing](/roof-washing) removes algae and grime without scouring the finish on a metal roof or the granules on a shingle one.',
         },
       ],
     },
-
     why: {
-      heading: "Why Premium Window Cleaning in Sullivan's Island, SC Matters",
-      subheading: 'Coastal Conditions. Clearer Views.',
+      eyebrow: 'Sullivan’s Island conditions',
+      heading: 'Salt, sand and thick greenery',
+      subheading: 'A small island with a lot of exposure.',
       image: WINDOW_CLEANING.elevatedBeachHouseSqueegee,
-      imageAlt: "Squeegeeing exterior glass on an elevated Sullivan's Island SC beach house",
+      imageAlt: 'Technician cleaning exterior glass on a raised beach house',
       items: [
         {
-          title: 'Salt Air and Coastal Weather Exposure',
-          text: 'Properties near the Atlantic Ocean can experience salt-related residue, humidity, windblown sand, and changing weather conditions. These environmental factors may leave exterior windows looking cloudy or spotted. Regular window cleaning helps remove visible accumulation and maintain clearer glass, particularly on surfaces facing prevailing coastal winds.',
+          title: 'Salt on metal',
+          text: 'Hinges, light fixtures and railings show corrosion first. Rinsing salt off as part of a house wash is an easy way to be kinder to them.',
         },
         {
-          title: 'Distinctive Coastal Property Conditions',
-          text: 'Homes throughout <a href="https://sullivansisland.sc.gov/" target="_blank" style="text-decoration: underline; display: inline">Sullivan\'s Island, SC</a> may feature elevated living areas, expansive windows, and outdoor-facing glass designed to capture natural light and surrounding views. These architectural features can make routine cleaning more involved, especially when exterior panes are difficult to reach or frequently exposed to coastal debris.',
+          title: 'Dense plants near the house',
+          text: 'The maritime thicket behind the dunes gives great privacy and holds moisture. Walls behind wax myrtles and oleanders stay damp and grow mildew.',
         },
         {
-          title: 'Maintaining the Appearance of Island Homes',
-          text: 'Coastal residences often feature windows that connect indoor spaces with porches, landscaped areas, and outdoor surroundings. When glass becomes marked by fingerprints or environmental buildup, these views can appear less inviting. Routine window maintenance helps preserve a polished presentation while complementing other property-care efforts throughout the year.',
+          title: 'Height',
+          text: 'With living space raised above flood level, the first floor is really the second. We use water-fed poles to reach much of that glass from the ground.',
         },
       ],
     },
-
     faq: {
+      title: "Sullivan's Island Exterior Cleaning Questions",
       items: [
         {
-          question: "How often should coastal homeowners schedule window cleaning in Sullivan's Island, SC?",
-          answer:
-            'Cleaning frequency depends on proximity to the shoreline, wind exposure, visible salt residue, and surrounding vegetation. Ocean-facing windows may require attention more frequently than sheltered panes. Soakd provides residential window cleaning that helps homeowners address buildup according to actual property conditions rather than relying on a fixed maintenance schedule.',
+          question: 'Can you clean old wavy glass?',
+          answer: 'Yes, by hand and with light pressure. Tell us if any panes are cracked or the glazing putty is loose, since those should be repaired before anyone scrubs them.',
         },
         {
-          question: "Can professional window cleaning handle elevated coastal homes in Sullivan's Island, SC?",
-          answer:
-            'Yes. Elevated homes may have upper-level windows that are difficult to reach using ordinary household cleaning methods. Professional equipment can make these areas more manageable, although accessibility varies by property. Soakd offers window cleaning for multi-story residences, helping homeowners address exterior glass and surrounding components without undertaking difficult cleaning tasks themselves.',
+          question: 'Is soft washing safe for cedar shingles?',
+          answer: 'Yes, when it is done at low pressure. The wood will look lighter once the mildew is gone. If you like the silvered look, tell us so we can talk about how much to take off.',
         },
         {
-          question: "What should homeowners expect from professional window cleaning in Sullivan's Island, SC?",
-          answer:
-            "Professional window cleaning generally focuses on removing visible dirt, spots, and environmental residue from glass while addressing applicable surrounding components. Soakd's residential service includes interior and exterior windows, screens, tracks, and sills. Homeowners can discuss their property's layout and cleaning needs before scheduling to clarify the intended service scope.",
+          question: 'Do you clean second homes when the owners are away?',
+          answer: 'Exterior-only work can usually be arranged that way. For inside windows, someone needs to let us in. Tell us your preference when you request a quote.',
+        },
+        {
+          question: 'Which nearby areas do you cover?',
+          answer: '[Isle of Palms](/service-areas/charleston-county-sc/isle-of-palms) across Breach Inlet and [Mount Pleasant](/service-areas/charleston-county-sc/mount-pleasant) across the Ben Sawyer Bridge.',
         },
       ],
     },
-
     map: {
       variant: 'location',
       query: "Sullivan's Island, SC",
-      heading: "Sullivan's Island, SC Residential Window Washing Coverage",
-      subtext:
-        "Soakd provides residential window washing for homeowners seeking detailed coastal property care within its Charleston-area service region. Window washing in Sullivan's Island, SC helps address salt-related residue, windblown debris, pollen, and everyday grime affecting interior and exterior glass. Service also includes attention to screens, tracks, and sills, supporting clearer views and cleaner window areas across island residences.",
+      heading: 'Every station on the island',
+      subtext: 'We work throughout the [Town of Sullivan’s Island](https://sullivansisland.sc.gov/). Give us your station number and which side of Middle Street you are on, and we will know what kind of exposure to expect.',
     },
   },
 };

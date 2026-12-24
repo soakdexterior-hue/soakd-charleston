@@ -48,21 +48,15 @@ export default function ServiceAreas() {
         geoRegion="US-SC"
         geoPlacename="South Carolina"
         jsonLd={[
-          localBusinessSchema,
+          {
+            ...localBusinessSchema,
+            areaServed: areas.map((a) => ({ '@type': 'City', name: `${a.name}, ${BUSINESS.state}` })),
+          },
           serviceSchema(
             'Window Cleaning',
             'Professional residential window cleaning including interior and exterior glass, screens, tracks and sills.',
             'South Carolina'
           ),
-          {
-            '@context': 'https://schema.org',
-            '@type': 'HomeAndConstructionBusiness',
-            '@id': 'https://soakdcharleston.com/#business',
-            name: BUSINESS.name,
-            url: 'https://soakdcharleston.com',
-            telephone: BUSINESS.telephone,
-            areaServed: areas.map((a) => ({ '@type': 'City', name: a.name })),
-          },
           breadcrumbSchema([
             { name: 'Home', url: '/' },
             { name: 'Service Areas', url: '/service-areas' },

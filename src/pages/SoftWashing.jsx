@@ -4,6 +4,7 @@ import { CheckCircle, Phone, ArrowRight, ShieldCheck } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import CTASection from '../components/shared/CTASection';
 import SEO from '../components/shared/SEO';
+import { servicePageSchema } from '@/components/seo/SEOHead';
 
 const IDEAL_FOR = [
   'Vinyl and wood siding',
@@ -21,6 +22,7 @@ export default function SoftWashing() {
         title="Soft Washing Services Charleston SC | Soakd Pressure Washing"
         description="Safe soft washing services in Charleston SC. Gentle on your home, tough on dirt. Serving the Lowcountry. Call 843-826-6708."
         canonical="/soft-washing"
+        schema={servicePageSchema('soft-washing')}
       />
       <section className="relative overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-20">

@@ -14,11 +14,15 @@ import { fileURLToPath } from 'url';
 
 import { services, servicePath } from '../src/data/services.js';
 import { seoPages } from '../src/data/seo-pages/index.js';
+import { BLOG_POSTS, blogPostPath } from '../src/data/blog-posts.js';
 
 const SITE_URL = 'https://soakdcharleston.com';
-const TODAY = new Date().toISOString().split('T')[0];
 
-// Never sitemapped: /template-preview (internal harness, noindexed).
+// No <lastmod>: stamping every URL with the build date told Google all pages
+// changed on every deploy, which teaches it to ignore the field. Add it back
+// only from a real per-page modified date.
+
+// Never sitemapped: /template-preview, /search-console, /about-media (internal, noindexed).
 const entries = [
   { path: '/', changefreq: 'weekly', priority: '1.0' },
   { path: '/services', changefreq: 'monthly', priority: '0.9' },
@@ -40,6 +44,12 @@ const entries = [
       changefreq: 'monthly',
       priority: '0.9',
     })),
+
+  ...BLOG_POSTS.map((post) => ({
+    path: blogPostPath(post),
+    changefreq: 'yearly',
+    priority: '0.6',
+  })),
 
   // Every SEO template page — county, city, location service, primary service.
   // Registry presence means the page exists, so nothing here can 404.
@@ -66,7 +76,6 @@ ${entries
   .map(
     (e) => `  <url>
     <loc>${SITE_URL}${e.path}</loc>
-    <lastmod>${TODAY}</lastmod>
     <changefreq>${e.changefreq}</changefreq>
     <priority>${e.priority}</priority>
   </url>`

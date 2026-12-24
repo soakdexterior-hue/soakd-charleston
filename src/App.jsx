@@ -18,6 +18,7 @@ import About from './pages/About';
 import Reviews from './pages/Reviews';
 import Contact from './pages/Contact';
 import Blog from './pages/Blog';
+import BlogPost from './pages/BlogPost';
 import Services from './pages/Services';
 import ServiceAreas from './pages/ServiceAreas';
 import FAQ from './pages/FAQ';
@@ -27,6 +28,7 @@ import AboutMedia from './pages/AboutMedia';
 import TemplatePreview from './pages/TemplatePreview';
 import SeoPage from './pages/SeoPage';
 import { seoPages } from '@/data/seo-pages';
+import { BLOG_POSTS, blogPostPath } from '@/data/blog-posts';
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
@@ -62,6 +64,9 @@ const AuthenticatedApp = () => {
         <Route path="/reviews" element={<Reviews />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/blog" element={<Blog />} />
+        {BLOG_POSTS.map((post) => (
+          <Route key={post.slug} path={blogPostPath(post)} element={<BlogPost post={post} />} />
+        ))}
         <Route path="/services" element={<Services />} />
         <Route path="/service-areas" element={<ServiceAreas />} />
         <Route path="/faq" element={<FAQ />} />

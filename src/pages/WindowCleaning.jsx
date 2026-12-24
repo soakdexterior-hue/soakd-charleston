@@ -4,6 +4,7 @@ import { CheckCircle, Phone, ArrowRight, Sparkles } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import CTASection from '../components/shared/CTASection';
 import SEO from '../components/shared/SEO';
+import { servicePageSchema } from '@/components/seo/SEOHead';
 
 const BENEFITS = [
   'Crystal clear interior and exterior windows',
@@ -21,6 +22,7 @@ export default function WindowCleaning() {
         title="Professional Window Cleaning Charleston SC | Soakd Pressure Washing"
         description="Professional residential window cleaning in Charleston, Summerville & Mount Pleasant SC. Clean Window Guarantee. Free quotes. Call 843-826-6708."
         canonical="/window-cleaning"
+        schema={servicePageSchema('window-cleaning')}
       />
       {/* Hero */}
       <section className="relative overflow-hidden bg-primary">

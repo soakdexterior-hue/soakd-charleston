@@ -15,7 +15,12 @@ export const BUSINESS = {
   phoneHref: 'tel:+18438266708',
   telephone: '+1-843-826-6708',
   email: 'info@soakdcharleston.com',
-  address: 'Charleston, SC',
+  // Address and hours mirror the Google Business Profile. Google cross-checks the
+  // two, so change them there and here together.
+  streetAddress: '62 South St',
+  postalCode: '29403',
+  address: '62 South St, Charleston, SC 29403',
+  hours: 'Open 24 hours',
   city: 'Charleston',
   state: 'SC',
   tagline: 'Exterior Done Premium',
@@ -40,5 +45,10 @@ export const GOOGLE_BUSINESS = {
   reviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJi_Hr1c6ssiYRzp_sRGEyQeo',
   embedUrl: 'https://www.google.com/maps?cid=16879828271710904270&output=embed',
   rating: 5.0,
-  reviewCount: 252, // as of December 2026 — bump when the listing moves
 };
+
+/**
+ * GA4 Measurement ID ("G-XXXXXXXXXX"). Analytics stays off while this is empty —
+ * see src/lib/analytics.js. Not a secret; it is visible on any site using GA4.
+ */
+export const GA4_MEASUREMENT_ID = '';

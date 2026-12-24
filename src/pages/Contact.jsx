@@ -8,6 +8,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
 import SEO from '../components/shared/SEO';
+import { BUSINESS } from '@/data/business';
+import { trackLead } from '@/lib/analytics';
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -18,6 +20,7 @@ export default function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     await base44.functions.invoke('handleContactForm', form);
+    trackLead('contact_page', form.service);
     setSubmitted(true);
   };
 
@@ -198,7 +201,11 @@ export default function Contact() {
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-sm text-muted-foreground">Service Area</p>
+                    <p className="text-sm text-muted-foreground">Address</p>
+                    <p className="font-semibold text-foreground">{BUSINESS.address}</p>
+                    <p className="text-sm text-muted-foreground mt-3">Hours</p>
+                    <p className="font-semibold text-foreground">{BUSINESS.hours}</p>
+                    <p className="text-sm text-muted-foreground mt-3">Service Area</p>
                     <p className="font-semibold text-foreground">Charleston, SC &amp; Surrounding Areas</p>
                   </div>
                 </div>

@@ -10,9 +10,11 @@ export default function SEO({
   description,
   canonical,
   ogImage = DEFAULT_IMAGE,
-  schema = null,
+  schema = null, // one JSON-LD object, or an array of them
+  noindex = false,
 }) {
   const fullCanonical = `${SITE_URL}${canonical}`;
+  const schemas = schema ? [schema].flat() : [];
 
   return (
     <Helmet>
@@ -20,6 +22,7 @@ export default function SEO({
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={fullCanonical} />
+      {noindex && <meta name="robots" content="noindex,nofollow" />}
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />
@@ -39,11 +42,11 @@ export default function SEO({
       <meta name="twitter:image" content={ogImage} />
 
       {/* Schema JSON-LD */}
-      {schema && (
-        <script type="application/ld+json">
-          {JSON.stringify(schema)}
+      {schemas.map((item, i) => (
+        <script key={i} type="application/ld+json">
+          {JSON.stringify(item)}
         </script>
-      )}
+      ))}
     </Helmet>
   );
 }

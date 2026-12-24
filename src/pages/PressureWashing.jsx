@@ -4,6 +4,7 @@ import { CheckCircle, Phone, ArrowRight, Zap } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import CTASection from '../components/shared/CTASection';
 import SEO from '../components/shared/SEO';
+import { servicePageSchema } from '@/components/seo/SEOHead';
 
 const SURFACES = [
   'Driveways and walkways',
@@ -21,6 +22,7 @@ export default function PressureWashing() {
         title="Pressure Washing Charleston SC | Soakd Pressure Washing"
         description="Expert pressure washing in Charleston SC. House washing, driveway cleaning & more. Fast response. Free quote at 843-826-6708."
         canonical="/pressure-washing"
+        schema={servicePageSchema('pressure-washing')}
       />
       <section className="relative overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-20">

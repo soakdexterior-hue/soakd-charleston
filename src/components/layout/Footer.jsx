@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Facebook, Star, ArrowUpRight } from 'lucide-react';
-import { GOOGLE_BUSINESS } from '@/data/business';
+import { BUSINESS, GOOGLE_BUSINESS } from '@/data/business';
 import { childrenOf } from '@/data/seo-pages';
 
 const SERVICES = [
@@ -102,7 +102,11 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3 text-white/70 text-sm">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
-                Charleston, SC &amp; Surrounding Areas
+                <span>
+                  {BUSINESS.address}
+                  <br />
+                  {BUSINESS.hours}
+                </span>
               </li>
               <li>
                 <a

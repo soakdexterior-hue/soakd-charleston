@@ -3,17 +3,11 @@ import { Link } from 'react-router-dom';
 import { Phone, ArrowRight, Star, ShieldCheck, CheckCircle, Sparkles, Zap, Award, Building2, CalendarCheck, Users, ThumbsUp } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import SEO from '../components/shared/SEO';
+import { websiteSchema, localBusinessSchema } from '@/components/seo/SEOHead';
 import { GOOGLE_BUSINESS } from '@/data/business';
+import { pickReviews } from '@/data/reviews';
 
-const HOME_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Soakd Pressure Washing",
-  "telephone": "843-826-6708",
-  "url": "https://soakdcharleston.com",
-  "address": { "@type": "PostalAddress", "addressLocality": "Charleston", "addressRegion": "SC", "addressCountry": "US" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": String(GOOGLE_BUSINESS.reviewCount) }
-};
+const HOME_SCHEMA = [websiteSchema, localBusinessSchema];
 
 const TRUCK_IMG     = "https://media.base44.com/images/public/69bdabf65e992908c9993001/3227f4cb6_Soakdtruck2.png";
 
@@ -52,12 +46,12 @@ const WHY_US = [
   { title: 'Locally Owned',            desc: 'Your neighbors — not a franchise. We care about this community.' },
 ];
 
-// Word-for-word reviews from the Google listing. Never paraphrase or invent one.
-const REVIEWS = [
-  { name: "Dorothy Mohamed", text: "I want to give a big thank you to Soakd for doing such a wonderful job pressure washing my house! They were professional, friendly, and easy to work with from start to finish. My house looks great, and I couldn’t be happier with the results. I highly recommend Soakd to anyone looking for quality service!" },
-  { name: "Denis Brooks", text: "Best results of any outside window cleaning EVER and I have lived here 26 years. Professional, prompt and would never use another company……by the way my home is 3 stories." },
-  { name: "Ted Skinner", text: "These guys are a force of nature and took my home from the mildew to shine in a day. Very polite and did my neighbors house and driveway after getting jealous of mine." },
-];
+// The three shown in full on this page; the ticker runs different ones so no
+// review appears in both places.
+const REVIEWS = pickReviews('Dorothy Mohamed', 'Denis Brooks', 'Ted Skinner');
+const TICKER_REVIEWS = pickReviews(
+  'Terry Jarocki', 'Mason Lukowski', 'Lynn Fabrizio', 'Alan Richey', 'Searra Sawka'
+);
 
 // Staggered reveal hook
 function useReveal() {
@@ -94,7 +88,7 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Soakd Pressure Washing | Charleston Pressure & Window Cleaning"
+        title="Pressure Washing & Window Cleaning Charleston SC | Soakd"
         description="Soakd Pressure Washing provides pressure washing, soft washing, window cleaning and gutter cleaning in Charleston, SC and the Lowcountry. Call 843-826-6708."
         canonical="/"
         schema={HOME_SCHEMA}
@@ -139,7 +133,7 @@ export default function Home() {
             </div>
             {/* Stats */}
             <div className="flex gap-8">
-              {[['200+','5-Star Reviews'],['500+','Happy Customers'],['100%','Guaranteed']].map(([num, label]) => (
+              {[['200+','5-Star Reviews'],['500+','Homes Cleaned'],['100%','Guaranteed']].map(([num, label]) => (
                 <div key={label}>
                   <div className="text-3xl font-extrabold text-white">{num}</div>
                   <div className="text-white/50 text-xs mt-0.5">{label}</div>
@@ -157,12 +151,18 @@ export default function Home() {
         <div className="relative">
           <div className="absolute left-0 top-0 bottom-0 w-24 z-10" style={{ background: 'linear-gradient(to right, #0c1830, transparent)' }} />
           <div className="absolute right-0 top-0 bottom-0 w-24 z-10" style={{ background: 'linear-gradient(to left, #0c1830, transparent)' }} />
-          <div className="flex gap-6 w-max" style={{ animation: 'ticker 40s linear infinite' }}>
-            {[...REVIEWS, ...REVIEWS, ...REVIEWS, ...REVIEWS].map((r, i) => (
-              <div key={i} className="flex items-center gap-3 bg-white/5 border border-white/10 rounded-xl px-5 py-3 shrink-0">
-                <div className="flex gap-0.5">{[1,2,3,4,5].map(s => <Star key={s} className="w-3 h-3 fill-yellow-400 text-yellow-400" />)}</div>
-                <p className="text-white/70 text-sm shrink-0 max-w-xs" style={{ maxWidth: '280px', overflow: 'hidden', whiteSpace: 'nowrap', textOverflow: 'ellipsis' }}>"{r.text}"</p>
-                <p className="text-white/40 text-xs shrink-0">— {r.name}</p>
+          {/* Two identical halves make the -50% loop seamless; the second is
+              decorative, so it is hidden from assistive tech. */}
+          <div className="flex w-max" style={{ animation: 'ticker 40s linear infinite' }}>
+            {[false, true].map((isCopy) => (
+              <div key={String(isCopy)} aria-hidden={isCopy} className="flex gap-6 pr-6">
+                {TICKER_REVIEWS.map((r) => (
+                  <div key={r.name} className="flex items-center gap-3 bg-white/5 border border-white/10 rounded-xl px-5 py-3 shrink-0">
+                    <div className="flex gap-0.5">{[1,2,3,4,5].map(s => <Star key={s} className="w-3 h-3 fill-yellow-400 text-yellow-400" />)}</div>
+                    <p className="text-white/70 text-sm shrink-0 max-w-xs" style={{ maxWidth: '280px', overflow: 'hidden', whiteSpace: 'nowrap', textOverflow: 'ellipsis' }}>"{r.text}"</p>
+                    <p className="text-white/40 text-xs shrink-0">— {r.name}</p>
+                  </div>
+                ))}
               </div>
             ))}
           </div>

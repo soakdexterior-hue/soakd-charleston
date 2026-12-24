@@ -5,8 +5,27 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Search, MousePointerClick, Eye, Target, RefreshCw, TrendingUp, Calendar } from 'lucide-react';
 import SEO from '@/components/shared/SEO';
+import AdminOnly from '@/components/AdminOnly';
 
+// Internal: admin-only and noindexed. The noindex sits outside the gate so a
+// crawler, which only ever sees the sign-in message, still reads it.
 export default function SearchConsole() {
+  return (
+    <>
+      <SEO
+        title="Search Console Dashboard | Soakd Pressure Washing"
+        description="Internal page for the Soakd team."
+        canonical="/search-console"
+        noindex
+      />
+      <AdminOnly>
+        <Dashboard />
+      </AdminOnly>
+    </>
+  );
+}
+
+function Dashboard() {
   const [snapshot, setSnapshot] = useState(null);
   const [loading, setLoading] = useState(true);
   const [syncing, setSyncing] = useState(false);
@@ -49,11 +68,6 @@ export default function SearchConsole() {
 
   return (
     <>
-      <SEO
-        title="Search Console Dashboard | Soakd Pressure Washing"
-        description="Google Search Console performance data for soakdcharleston.com"
-        canonical="/search-console"
-      />
       <div className="min-h-screen bg-muted/30 py-8 md:py-12">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           {/* Header */}

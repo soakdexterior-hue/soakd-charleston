@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { base44 } from '@/api/base44Client';
+import { trackLead } from '@/lib/analytics';
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
@@ -13,6 +14,7 @@ export default function ChatWidget() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     await base44.functions.invoke('handleContactForm', { name: form.name, phone: form.phone, message: form.message, email: '', service: '', address: '' });
+    trackLead('chat_widget');
     setSent(true);
     setTimeout(() => {
       setSent(false);

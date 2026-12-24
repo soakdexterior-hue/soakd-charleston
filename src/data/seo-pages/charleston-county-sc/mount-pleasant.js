@@ -1,12 +1,11 @@
-import { IMAGES } from '../../media.js';
+import { JOB_PHOTOS } from '../../media.js';
 
 /**
- * Mount Pleasant, SC — city page (Broad Stroke), nested under Charleston County.
- * September '26 batch: "Window Cleaning - Mount Pleasant, SC".
+ * Mount Pleasant, SC — city page.
  *
- * Copy is Karan's, verbatim. The internal home link sits in the hero
- * description; the external Mount Pleasant link sits in the third Benefits
- * bullet.
+ * Covers every exterior service, not only windows. Keep the copy specific to
+ * this place: if a paragraph would still be true with another town's name in it,
+ * rewrite it. No invented jobs, prices, statistics or reviews.
  */
 export default {
   type: 'city',
@@ -14,91 +13,98 @@ export default {
   parentPath: '/service-areas/charleston-county-sc',
   name: 'Mount Pleasant, SC',
   geoPlacename: 'Mount Pleasant',
-  // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc/mount-pleasant.jpg',
+  cardDescription: 'From Old Village cottages to newer homes in Park West and Carolina Park.',
 
-  metaTitle: 'Dependable Window Cleaning in Mount Pleasant, SC | Soakd Pressure Washing',
+  metaTitle: 'Pressure Washing & Window Cleaning Mount Pleasant SC | Soakd',
   metaDescription:
-    'Soakd offers dependable window cleaning in Mount Pleasant, SC with detailed care for clearer glass and easier home upkeep. Schedule service. Call Now!',
+    'Driveways, siding, windows and gutters cleaned from the Old Village to Park West. Locally owned and insured. Free quotes at 843-826-6708.',
 
   copy: {
     hero: {
-      headline: 'Dependable Window Cleaning in Mount Pleasant, SC',
+      headline: 'Pressure Washing, Soft Washing and Window Cleaning in Mount Pleasant, SC',
       subtext:
-        'Soakd provides dependable window cleaning in Mount Pleasant, SC for homeowners seeking clearer glass and easier routine property care. Interior and exterior panes, screens, tracks, and sills can collect different types of buildup over time. <a href="https://soakdcharleston.com/" style="text-decoration: underline; display: inline">Soakd</a> delivers detailed window care designed to refresh these areas while reducing the demands of DIY cleaning.',
+        'Mount Pleasant runs from hundred-year-old cottages in the Old Village to brand-new streets in Carolina Park, and pine pollen lands on all of it. We wash driveways, siding, roofs and windows on both ends of town, with a price you know before we start.',
       image: '/images/service-areas/charleston-county-sc/mount-pleasant.jpg',
       imageAlt: 'Arthur Ravenel Jr. Bridge at dusk from Mount Pleasant, SC',
       formTitle: 'Get a Free Quote in Mount Pleasant',
     },
-
     benefits: {
-      heading: 'Why Choose Soakd for Dependable Window Cleaning in Mount Pleasant, SC?',
-      subheading: 'Convenient. Thorough. Consistent.',
-      image: IMAGES.waterFedPole,
-      imageAlt: 'Water-fed pole window cleaning on a Mount Pleasant SC home',
+      eyebrow: 'What we clean',
+      heading: 'One crew for the whole outside of the house',
+      subheading: 'Book one service or have it all done in the same visit.',
+      image: JOB_PHOTOS.mountPleasantWhiteHomeStairs,
+      imageAlt: 'Soakd technician carrying a hose up the front stairs of a white Mount Pleasant home',
       items: [
         {
-          title: 'Convenient Care for Active Households',
-          text: 'Window cleaning can become time-consuming when numerous panes and surrounding components require attention. Soakd provides an organized service that helps busy homeowners handle this maintenance without spending personal time working through interior glass, exterior surfaces, screens, tracks, and sills individually across the property.',
+          title: 'Driveways and sidewalks',
+          text: '[Pressure washing](/pressure-washing) takes algae, tire marks and ground-in dirt off concrete. Shaded driveways under pines tend to go dark first.',
         },
         {
-          title: 'A Detailed Process for Window Components',
-          text: 'Effective window care extends beyond obvious fingerprints or spots on the center of a pane. Soakd addresses interior and exterior glass together with screens, tracks, and sills, helping remove debris from areas that can remain dirty when homeowners rely primarily on quick surface cleaning between larger maintenance projects.',
+          title: 'Siding and trim',
+          text: '[Soft washing](/soft-washing) cleans fiber cement, vinyl and painted wood at low pressure, so water is not driven behind the boards.',
         },
         {
-          title: 'Consistent Service for Local Homes',
-          text: 'Properties throughout <a href="https://www.tompsc.com/" target="_blank" style="text-decoration: underline; display: inline">Mount Pleasant, SC</a> can have varied window layouts, including upper-level or less accessible panes. Soakd provides consistent attention across the areas being serviced, helping homeowners maintain a more uniform appearance rather than leaving inconvenient windows out of routine cleaning.',
+          title: 'Windows on two and three stories',
+          text: 'We clean high exterior glass from the ground with a water-fed pole where we can, then handle inside panes, screens, tracks and sills by hand. More on [window cleaning](/window-cleaning).',
+        },
+        {
+          title: 'Gutters',
+          text: 'Pine straw mats together in a gutter and holds water like a sponge. [Gutter cleaning](/gutter-cleaning) includes flushing the downspouts and photos of the finished work.',
         },
       ],
     },
-
     why: {
-      heading: 'Why Dependable Window Cleaning in Mount Pleasant, SC Matters',
-      subheading: 'Clarity. Comfort. Property Care.',
-      image: IMAGES.soap,
-      imageAlt: 'Scrubbing interior window glass in a Mount Pleasant SC home',
+      eyebrow: 'Mount Pleasant homes',
+      heading: 'What the job looks like east of the Cooper',
+      subheading: 'And what two neighbors had to say.',
+      image: JOB_PHOTOS.mountPleasantStuccoEntry,
+      imageAlt: 'Soakd technician on a ladder beside the front door of a stucco Mount Pleasant home',
       items: [
         {
-          title: 'Lowcountry Conditions Leave Their Mark',
-          text: 'Humidity, pollen, rain residue, airborne debris, and coastal influences can contribute to buildup on exterior glass. Dependable window cleaning in Mount Pleasant, SC helps remove visible accumulation as it develops, supporting clearer views while keeping window maintenance aligned with the other exterior-care tasks homeowners manage throughout changing seasons.',
+          title: 'Old Village',
+          text: 'Older cottages near the harbor have painted wood, brick piers and deep porches. These get the gentlest treatment, and salt haze on harbor-side glass is common.',
         },
         {
-          title: 'Busy Lifestyles Can Push Window Care Aside',
-          text: 'Detailed window cleaning may compete with work, family commitments, errands, and other household maintenance. Professional service provides a practical way to address panes and surrounding components without requiring homeowners to dedicate significant personal time to a task that can become increasingly involved on larger or multi-story properties.',
+          title: 'Park West, Dunes West and Carolina Park',
+          text: 'Newer two-story homes on wooded lots deal with pine pollen, shaded north walls and streaked roofs. Many are in neighborhoods with an HOA that notices.',
         },
         {
-          title: 'Cleaner Windows Support Everyday Presentation',
-          text: 'Smudged interior panes and dirty exterior glass can affect how polished a home feels even when surrounding spaces are maintained. Cleaning these surfaces is useful before gatherings, seasonal refreshes, move-in preparation, or simply when homeowners want natural views and window areas to appear cleaner during everyday living.',
+          title: 'Mason, Mount Pleasant',
+          text: '“Soaked did an incredible job on my home here in Mount Pleasant. Crew showed up on time and were I have to say very efficient!” Mason Lukowski, Google review',
+        },
+        {
+          title: 'Alan, Mount Pleasant',
+          text: '“Jack and Aj did a great job cleaning our exterior windows here in mount pleasant. I will definitely use them again, our windows have never looked better!” Alan Richey, Google review',
         },
       ],
     },
-
     faq: {
+      title: 'Mount Pleasant Exterior Cleaning Questions',
       items: [
         {
-          question: 'When should I schedule window cleaning for my Mount Pleasant, SC home?',
-          answer:
-            'The right timing depends on the home’s surroundings, visible buildup, pollen exposure, weather, and personal maintenance preferences. Service may be useful when spots or residue begin affecting window clarity. Soakd provides residential window care based on the property’s needs rather than assuming every Mount Pleasant household requires the same cleaning schedule.',
+          question: 'I got an HOA letter about my driveway or siding. Can you help?',
+          answer: 'Yes. Call or text us with what the letter lists and the date it gives you. Green siding and dark concrete are the usual complaints, and both can normally be handled in one visit.',
         },
         {
-          question: 'Can window cleaning help with pollen on a Mount Pleasant, SC property?',
-          answer:
-            'Yes. Pollen can settle on exterior glass, screens, sills, and other window areas, particularly when seasonal conditions increase airborne debris. Professional cleaning helps remove this visible accumulation as part of routine property maintenance. Soakd addresses multiple window components, making the service useful when pollen leaves windows looking dusty or less clear.',
+          question: 'When should I wash the house, before or after pollen season?',
+          answer: 'After, if you are only doing it once a year. Pine pollen coats everything in late winter and spring, so washing once it has stopped falling means you are not cleaning twice. If the yellow film bothers you sooner, windows and the front porch are worth doing on their own.',
         },
         {
-          question: 'Is professional window cleaning suitable for multi-story homes in Mount Pleasant, SC?',
-          answer:
-            'Yes. Multi-story properties can include elevated exterior panes that are inconvenient for homeowners to incorporate into ordinary cleaning. Professional window care provides a more practical way to address these areas alongside accessible windows. Soakd can service residential window components as part of a detailed approach to maintaining the property’s overall appearance.',
+          question: 'Will pressure washing damage my siding?',
+          answer: 'High pressure can, which is why we do not use it there. Siding gets soft washing, where a biodegradable cleaning solution does the work at low pressure. High pressure is for concrete and other hard surfaces.',
+        },
+        {
+          question: 'Do you work in I’On, Snee Farm and Belle Hall?',
+          answer: 'Yes, we work throughout Mount Pleasant, and just over the bridges on [Sullivan’s Island](/service-areas/charleston-county-sc/sullivans-island), [Isle of Palms](/service-areas/charleston-county-sc/isle-of-palms) and [Daniel Island](/service-areas/berkeley-county-sc/daniel-island).',
         },
       ],
     },
-
     map: {
       variant: 'location',
       query: 'Mount Pleasant, SC',
-      heading: 'Mount Pleasant, SC Residential Window Washing Coverage',
-      subtext:
-        'Soakd provides residential window washing within its Charleston-area service coverage for properties needing clearer glass and detailed window upkeep. Window washing in Mount Pleasant, SC can address interior and exterior panes, screens, tracks, and sills, helping homeowners manage fingerprints, pollen, humidity-related residue, and everyday debris while maintaining cleaner-looking windows across different home layouts and property settings.',
+      heading: 'Exterior cleaning throughout Mount Pleasant',
+      subtext: 'From Shem Creek up Highway 17 to Carolina Park, we cover the whole [Town of Mount Pleasant](https://www.tompsc.com/). Most jobs are booked within 48 hours.',
     },
   },
 };

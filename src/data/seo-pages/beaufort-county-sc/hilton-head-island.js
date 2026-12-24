@@ -1,14 +1,11 @@
-import { WINDOW_CLEANING } from '../../media.js';
+import { IMAGES, JOB_PHOTOS } from '../../media.js';
 
 /**
- * Hilton Head Island, SC — city page (Broad Stroke), nested under Beaufort County.
- * December '26 batch: "Window Cleaning - Hilton Head Island, SC".
+ * Hilton Head Island, SC — city page.
  *
- * Copy is Karan's, verbatim. The external Town of Hilton Head Island link sits
- * in the third Why bullet; the internal home link opens the map description.
- *
- * Area photo: "Hilton Head Island Lighthouse June 2026" by Locust member,
- * Wikimedia Commons, CC BY 4.0. The hero carries the credit line the licence requires.
+ * Covers every exterior service, not only windows. Keep the copy specific to
+ * this place: if a paragraph would still be true with another town's name in it,
+ * rewrite it. No invented jobs, prices, statistics or reviews.
  */
 export default {
   type: 'city',
@@ -16,92 +13,95 @@ export default {
   parentPath: '/service-areas/beaufort-county-sc',
   name: 'Hilton Head Island, SC',
   geoPlacename: 'Hilton Head Island',
-  // Image path mirrors the page URL.
   cardImage: '/images/service-areas/beaufort-county-sc/hilton-head-island.jpg',
+  cardDescription: 'Villas and vacation homes under a heavy tree canopy.',
 
-  metaTitle: 'High-Quality Window Cleaning in Hilton Head Island, SC | Soakd Pressure Washing',
+  metaTitle: 'Hilton Head Pressure Washing & Window Cleaning | Soakd',
   metaDescription:
-    'Soakd offers high-quality window cleaning in Hilton Head Island, SC for coastal homes, vacation properties, and clearer ocean views. Call Now!',
+    'Villas, vacation homes and shaded driveways cleaned on Hilton Head Island. Windows, soft washing, pressure washing. Free quotes: 843-826-6708.',
 
   copy: {
     hero: {
-      headline: 'High-Quality Window Cleaning in Hilton Head Island, SC',
+      headline: 'Pressure Washing and Window Cleaning on Hilton Head Island',
       subtext:
-        'Soakd provides high-quality window cleaning in Hilton Head Island, SC for homeowners seeking unobstructed views and well-maintained coastal residences. Oceanfront properties and vacation homes can accumulate salt deposits, windblown sand, and everyday grime on glass. Detailed cleaning of interior and exterior windows, screens, tracks, and sills helps restore clarity and simplify seasonal property maintenance.',
+        'Hilton Head hides its houses in the trees, usually behind a gate and painted in quiet, natural colors. Dark siding and deep shade can hide mildew for a long time. By the time you notice it, the walkway is slick and the windows are spotted too.',
       image: '/images/service-areas/beaufort-county-sc/hilton-head-island.jpg',
       imageAlt: 'Harbour Town Lighthouse and marina on Hilton Head Island, SC',
       imageCredit: 'Locust member / Wikimedia Commons, CC BY 4.0',
       formTitle: 'Get a Free Quote in Hilton Head Island',
     },
-
     benefits: {
-      heading: 'Why Choose Soakd for High-Quality Window Cleaning in Hilton Head Island, SC?',
-      subheading: 'Convenient Care. Exceptional Attention.',
-      image: WINDOW_CLEANING.oceanViewPictureWindow,
-      imageAlt: 'Squeegeeing an ocean-view picture window in a Hilton Head Island SC vacation home',
+      eyebrow: 'What we clean',
+      heading: 'For owners who live here and owners who don’t',
+      subheading: 'Exterior care for homes, villas and rentals.',
+      image: JOB_PHOTOS.softWashShinglesClose,
+      imageAlt: 'Soakd technician washing painted shingle siding, seen from behind',
       items: [
         {
-          title: 'Convenient Service for Seasonal Property Owners',
-          text: 'Managing a second home or vacation residence can involve coordinating several maintenance responsibilities before returning to the island. Soakd simplifies window upkeep by addressing multiple window components during professional service, helping property owners reduce their maintenance workload and spend more time enjoying their coastal surroundings.',
+          title: 'Walks and driveways',
+          text: 'Pine straw and oak leaves leave brown tannin stains on concrete, and algae follows. [Pressure washing](/pressure-washing) takes care of both.',
         },
         {
-          title: 'Window Cleaning for Expansive Residential Glass',
-          text: "Oceanfront residences, golf-course homes, and properties with large picture windows can present different cleaning requirements. Soakd provides residential window care suited to varying window configurations and accessibility needs, helping homeowners maintain the glass surfaces that frame their property's distinctive outdoor views and architectural features.",
+          title: 'Earth-tone siding and stucco',
+          text: 'Growth is hard to see on tan, gray and brown walls. [Soft washing](/soft-washing) often shows owners how far the color had drifted.',
         },
         {
-          title: 'Consistent Attention Across Interior and Exterior Surfaces',
-          text: 'Windows facing the ocean may accumulate considerably more residue than sheltered panes elsewhere in the same residence. Soakd addresses these varying conditions through organized window care, helping maintain a consistent appearance across the property while giving attention to screens, tracks, and sills alongside the glass.',
+          title: 'View windows',
+          text: '[Window cleaning](/window-cleaning) for salt-hazed ocean glass and pollen-coated golf and lagoon views, inside and out.',
+        },
+        {
+          title: 'Roofs and gutters',
+          text: 'Pine straw collects in roof valleys and holds moisture. [Roof washing](/roof-washing) and [gutter cleaning](/gutter-cleaning) are best done together.',
         },
       ],
     },
-
     why: {
-      heading: 'Why High-Quality Window Cleaning in Hilton Head Island, SC Matters',
-      subheading: 'Clear Views. Coastal Living.',
-      image: WINDOW_CLEANING.saltFilmBeachHouse,
-      imageAlt: 'Wiping salt film off beach house windows on Hilton Head Island SC',
+      eyebrow: 'Hilton Head conditions',
+      heading: 'Gates, managers and guests',
+      subheading: 'The logistics matter as much as the cleaning.',
+      image: IMAGES.waterFedPole,
+      imageAlt: 'Soakd technician cleaning a tall arched window with a water-fed pole',
       items: [
         {
-          title: 'Oceanfront Exposure Can Leave Persistent Surface Deposits',
-          text: 'Salt carried by coastal winds can settle on exterior windows, leaving a cloudy film that becomes particularly noticeable in direct sunlight. High-quality window cleaning in Hilton Head Island, SC helps remove surface residue, allowing homeowners to enjoy clearer views of beaches, tidal waterways, and surrounding coastal landscapes.',
+          title: 'Gated communities',
+          text: 'Sea Pines, Hilton Head Plantation, Palmetto Dunes and others each have their own gate rules. Let us know who arranges the vendor pass.',
         },
         {
-          title: 'Natural Light Enhances Island Living Spaces',
-          text: "Many coastal residences feature expansive windows that connect indoor living areas with outdoor scenery. Accumulated dirt and smudges can diminish the clarity of these views and reduce the amount of natural light entering rooms. Regular glass cleaning helps maintain brighter interiors that complement the island's outdoor-oriented lifestyle.",
+          title: 'Turnover days',
+          text: 'In season, many rentals change over on the same weekend days. Midweek gaps or the shoulder months are easier on guests and on scheduling.',
         },
         {
-          title: 'Seasonal Occupancy Requires Thoughtful Property Preparation',
-          text: 'Vacation residences throughout <a href="https://hiltonheadislandsc.gov/" target="_blank" style="text-decoration: underline; display: inline">Hilton Head Island, SC</a> may remain unoccupied between visits while exterior windows continue collecting environmental debris. Including window cleaning in seasonal property preparation helps address accumulated grime before homeowners return, creating a more welcoming environment and reducing maintenance responsibilities during their stay.',
+          title: 'Off-island owners',
+          text: 'If you manage your house from another state, tell us how you would like to approve the quote and who has the keys for any inside glass.',
         },
       ],
     },
-
     faq: {
+      title: 'Hilton Head Island Exterior Cleaning Questions',
       items: [
         {
-          question: 'Can I arrange window cleaning for my Hilton Head Island, SC vacation home before returning to the island?',
-          answer:
-            "Yes. Arranging window cleaning before returning to a seasonal residence can help address accumulated grime and reduce maintenance tasks upon arrival. Property access and appointment availability should be discussed beforehand. Soakd can coordinate residential window care according to the property's cleaning requirements and the homeowner's preferred scheduling arrangements.",
+          question: 'Can you clean my villa if I don’t own the building exterior?',
+          answer: 'Usually the windows, screens, patio and entry are yours, and the siding and roof belong to the regime. Check your documents, then ask us to quote only your part.',
         },
         {
-          question: 'How frequently should oceanfront homes receive window cleaning in Hilton Head Island, SC?',
-          answer:
-            "Oceanfront windows may need more frequent cleaning than sheltered inland properties because of airborne salt, coastal winds, and humidity. Visible film or spotting can indicate that maintenance is needed. Soakd provides residential window cleaning that helps homeowners manage these deposits according to their property's exposure and individual maintenance preferences.",
+          question: 'What is the best time of year?',
+          answer: 'Late spring, once the pine pollen is down, suits most owners. For rentals, we suggest a second window cleaning in the fall, after the busiest months.',
         },
         {
-          question: 'Should I schedule window cleaning after exterior house washing in Hilton Head Island, SC?',
-          answer:
-            'Scheduling window cleaning after exterior house washing can help remove residual water spots or loosened debris that may remain on glass. This sequence can be useful when coordinating a broader coastal property refresh. Soakd provides detailed window care that homeowners can incorporate into their overall exterior maintenance plans.',
+          question: 'Why is my shaded walkway so slippery?',
+          answer: 'That is algae. It thrives where concrete stays damp under trees. Washing removes it, and trimming back low branches to let in some sun slows its return.',
+        },
+        {
+          question: 'Do you travel to Hilton Head from Charleston?',
+          answer: 'Yes, by appointment. It is a long drive for us, so we plan these jobs ahead. Ask for available dates when you request a quote.',
         },
       ],
     },
-
     map: {
       variant: 'location',
       query: 'Hilton Head Island, SC',
-      heading: 'Hilton Head Island, SC Residential Window Washing Coverage',
-      subtext:
-        '<a href="https://soakdcharleston.com/" style="text-decoration: underline; display: inline">Soakd</a> provides residential window washing for homeowners seeking detailed glass care across coastal residential settings. Window washing in Hilton Head Island, SC helps address salt deposits, windblown sand, fingerprints, and accumulated debris affecting oceanfront homes, seasonal residences, and properties near landscaped communities. Attention to glass and surrounding window components supports clearer views and manageable property upkeep.',
+      heading: 'Serving Hilton Head Island',
+      subtext: 'We take planned jobs across the [Town of Hilton Head Island](https://hiltonheadislandsc.gov/), and in nearby [Bluffton](/service-areas/beaufort-county-sc/bluffton) on the way.',
     },
   },
 };

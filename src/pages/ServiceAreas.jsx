@@ -19,18 +19,15 @@ import { BUSINESS } from '@/data/business';
  * Cards are derived from the registry: every page whose parentPath is
  * '/service-areas'. Counties appear here automatically as they are built.
  *
- * Copy is Karan's South Carolina page copy — meta, H1 and hero description
- * (used as the hub subtext), minus the citation markers his source document
- * carried. The internal home link is dropped here because the subtext sits on
- * the home-linked hub page itself; see the note in the conversation.
+ * Copy covers all services, not only window cleaning.
  */
 export default function ServiceAreas() {
   const hub = {
     variant: 'location',
     eyebrow: 'Our Locations',
-    heading: 'Service Areas for Window Cleaning in South Carolina',
+    heading: 'Where We Work in the Lowcountry',
     subtext:
-      'Soakd provides professional window cleaning in South Carolina for homeowners seeking clearer glass, cleaner frames, and a more polished exterior. Window cleaning can include interior and exterior glass along with screens, tracks, and sills.',
+      'We are based in downtown Charleston and wash houses, driveways, roofs, windows and gutters from the beach towns to Summerville. Farther out, in Beaufort and Colleton counties, we work by planned visit. Pick your county to see what homes there deal with.',
     items: childrenOf('/service-areas').map((child) => ({
       name: child.name,
       href: child.path,
@@ -42,27 +39,21 @@ export default function ServiceAreas() {
   return (
     <>
       <SEOHead
-        title="Professional Window Cleaning in South Carolina | Soakd Pressure Washing"
-        description="Soakd provides professional window cleaning in South Carolina with detailed service and flexible scheduling. Get cleaner, clearer windows. Call Now!"
+        title="Service Areas: Charleston, Summerville & Beaufort | Soakd"
+        description="Pressure washing, soft washing, windows, roofs and gutters across Charleston, Berkeley, Dorchester, Beaufort and Colleton counties. Find your town."
         canonical="/service-areas"
         geoRegion="US-SC"
         geoPlacename="South Carolina"
         jsonLd={[
-          localBusinessSchema,
-          serviceSchema(
-            'Window Cleaning',
-            'Professional residential window cleaning including interior and exterior glass, screens, tracks and sills.',
-            'South Carolina'
-          ),
           {
-            '@context': 'https://schema.org',
-            '@type': 'HomeAndConstructionBusiness',
-            '@id': 'https://soakdcharleston.com/#business',
-            name: BUSINESS.name,
-            url: 'https://soakdcharleston.com',
-            telephone: BUSINESS.telephone,
-            areaServed: areas.map((a) => ({ '@type': 'City', name: a.name })),
+            ...localBusinessSchema,
+            areaServed: areas.map((a) => ({ '@type': 'City', name: `${a.name}, ${BUSINESS.state}` })),
           },
+          serviceSchema(
+            'Exterior cleaning',
+            'Pressure washing, soft washing, roof washing, window cleaning and gutter cleaning for homes and businesses.',
+            'South Carolina Lowcountry'
+          ),
           breadcrumbSchema([
             { name: 'Home', url: '/' },
             { name: 'Service Areas', url: '/service-areas' },

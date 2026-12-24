@@ -1,12 +1,11 @@
-import { WINDOW_CLEANING } from '../media.js';
+import { JOB_PHOTOS } from '../media.js';
 
 /**
- * Charleston County, SC — county page (Nested Broad Stroke). July '26 batch.
+ * Charleston County, SC — county page.
  *
- * Copy is Karan's, verbatim. Links stay exactly where he placed them: the
- * external Charleston County link in the second Benefits bullet, and the
- * internal home link in the third FAQ answer. RichText renders both; the FAQ
- * link is flattened to plain text for the JSON-LD only.
+ * Covers every exterior service, not only windows. Keep the copy specific to
+ * this place: if a paragraph would still be true with another town's name in it,
+ * rewrite it. No invented jobs, prices, statistics or reviews.
  */
 export default {
   type: 'county',
@@ -14,94 +13,90 @@ export default {
   parentPath: '/service-areas',
   name: 'Charleston County, SC',
   geoPlacename: 'Charleston County',
-  // Image path mirrors the page URL.
   cardImage: '/images/service-areas/charleston-county-sc.jpg',
+  cardDescription: 'Beach towns, the historic peninsula, the sea islands and everything between.',
 
-  metaTitle: 'Premier Window Cleaning in Charleston County, SC | Soakd Pressure Washing',
+  metaTitle: 'Charleston County Pressure Washing & Exterior Cleaning | Soakd',
   metaDescription:
-    'Soakd offers premier window cleaning in Charleston County, SC for cleaner glass and detailed property care. Refresh your home’s windows. Call Now!',
+    'Exterior cleaning across Charleston County: beach houses, historic homes and shaded suburbs. Find your town or call Soakd at 843-826-6708.',
 
   copy: {
     hero: {
-      headline: 'Premier Window Cleaning in Charleston County, SC',
+      headline: 'Exterior Cleaning Across Charleston County',
       subtext:
-        'Soakd provides premier window cleaning in Charleston County, SC for homeowners who want clearer views and well-maintained windows without adding another demanding task to their schedules. Detailed window care helps remove accumulated grime from glass and surrounding areas, giving Lowcountry properties a cleaner appearance while supporting routine exterior and interior home maintenance.',
+        'Charleston County is long and thin, with ocean down one whole side. A house on the front beach at Folly and a brick ranch in West Ashley are twenty-some minutes apart and need completely different care. Find your town below, or read on for how we think about each part of the county.',
       image: '/images/service-areas/charleston-county-sc.jpg',
       imageAlt: 'Historic Charleston County, SC',
       formTitle: 'Get a Free Quote in Charleston County',
     },
-
     benefits: {
-      heading: 'Why Choose Soakd for Premier Window Cleaning in Charleston County, SC?',
-      subheading: 'Careful. Consistent. Property-Focused.',
-      image: WINDOW_CLEANING.twoTechsExterior,
-      imageAlt: 'Soakd technicians cleaning exterior windows on a Charleston County SC home',
+      eyebrow: 'Our services',
+      heading: 'What we do in every corner of the county',
+      subheading: 'Five services, matched to the surface in front of us.',
+      image: JOB_PHOTOS.johnsIslandBrickHome,
+      imageAlt: 'Brick home with a cobbled motor court in Charleston County',
       items: [
         {
-          title: 'Detailed Attention to Window Components',
-          text: 'Effective window care involves more than addressing obvious marks on the glass. Soakd provides a detailed approach that accounts for interior and exterior windows, screens, tracks, and sills, helping remove buildup from commonly overlooked areas and creating a more complete clean around each window.',
+          title: 'Pressure washing',
+          text: 'High pressure for hard surfaces only: driveways, sidewalks, pool decks and patios. [See pressure washing](/pressure-washing).',
         },
         {
-          title: 'A Process Designed for Different Properties',
-          text: 'Homes throughout <a href="https://www.charlestoncounty.org/" target="_blank" style="text-decoration: underline; display: inline">Charleston County, SC</a> range from compact residences to larger and multi-story properties. Soakd approaches window cleaning according to the property and its access needs, allowing difficult-to-reach glass and surrounding window components to receive appropriate attention without relying on a one-size-fits-all routine.',
+          title: 'Soft washing and roof washing',
+          text: 'Low pressure for siding, stucco and painted wood, and for the [black algae streaks](/roof-washing) that show up on so many local roofs. [See soft washing](/soft-washing).',
         },
         {
-          title: 'Consistent Care for a Polished Appearance',
-          text: 'Professional service helps homeowners avoid uneven results caused by hurried spot cleaning or neglected exterior panes. Soakd focuses on systematic window care, addressing visible residue and surrounding components so the finished property presents cleaner glass and a more maintained appearance from both inside and outside the home.',
+          title: 'Window cleaning',
+          text: 'Inside, outside, screens, tracks and sills. [See window cleaning](/window-cleaning).',
+        },
+        {
+          title: 'Gutter cleaning',
+          text: 'Debris out, downspouts flushed, photos when we are done. [See gutter cleaning](/gutter-cleaning).',
         },
       ],
     },
-
     why: {
-      heading: 'Why Premier Window Cleaning in Charleston County, SC Matters',
-      subheading: 'Visibility. Maintenance. Local Comfort.',
-      image: WINDOW_CLEANING.ladderSecondStorey,
-      imageAlt: 'Cleaning an upper-storey window on a multi-story Charleston County SC home',
+      eyebrow: 'County conditions',
+      heading: 'Three kinds of dirty in one county',
+      subheading: 'Which one sounds like your house?',
+      image: JOB_PHOTOS.mountPleasantRaisedHome,
+      imageAlt: 'Pale aqua raised home with double porches in Mount Pleasant',
       items: [
         {
-          title: 'Coastal Conditions Can Leave Visible Residue',
-          text: 'Charleston County’s coastal setting can expose residential windows to humidity and airborne environmental buildup, while pollen and everyday dirt can further affect their appearance. Routine window cleaning helps remove accumulated residue before it becomes an ongoing distraction, supporting clearer views and a cleaner-looking exterior throughout changing Lowcountry conditions.',
+          title: 'Salt: the barrier islands',
+          text: '[Folly Beach](/service-areas/charleston-county-sc/folly-beach), [Sullivan’s Island](/service-areas/charleston-county-sc/sullivans-island) and [Isle of Palms](/service-areas/charleston-county-sc/isle-of-palms) need windows cleaned every three to four months and a regular rinse of everything else.',
         },
         {
-          title: 'Clean Glass Complements Local Property Upkeep',
-          text: 'Window appearance can influence the overall presentation of homes, whether owners are completing seasonal maintenance, preparing for visitors, or simply keeping exterior surfaces looking cared for. Premier window cleaning in Charleston County, SC addresses visible smudges and buildup that can otherwise make an maintained property appear less polished.',
+          title: 'Shade: the older neighborhoods',
+          text: '[James Island](/service-areas/charleston-county-sc/james-island), West Ashley and parts of [Johns Island](/service-areas/charleston-county-sc/johns-island) sit under mature oaks. Mildew and full gutters are the main fights.',
         },
         {
-          title: 'Professional Service Simplifies Hard-to-Reach Cleaning',
-          text: 'Elevated and awkwardly positioned windows can turn routine maintenance into a challenging household project, particularly on multi-story properties. Professional window care provides a practical alternative for addressing these areas, helping homeowners maintain exterior glass without making difficult access another recurring responsibility on an already busy home-maintenance list.',
+          title: 'Pollen: everywhere, every spring',
+          text: 'Pine pollen turns the whole [county](https://www.charlestoncounty.org/) yellow. If you wash once a year, do it after the pollen stops.',
         },
       ],
     },
-
     faq: {
+      title: 'Charleston County Exterior Cleaning Questions',
       items: [
         {
-          question:
-            'When should coastal homeowners schedule window cleaning in Charleston County, SC?',
-          answer:
-            'There is no single schedule that suits every coastal home. Visible salt-related residue, pollen, weather exposure, surrounding vegetation, and personal preferences can all influence timing. Soakd can provide window cleaning based on current property conditions, helping Charleston County homeowners address buildup when their windows begin looking cloudy, spotted, or noticeably dirty.',
+          question: 'Which service should I start with?',
+          answer: 'Start with what is causing harm, not what looks worst. Overflowing gutters come first, then slippery walks, then mildew on siding, then windows. If the house is going on the market, reverse it.',
         },
         {
-          question:
-            'What areas are addressed during window cleaning for homes in Charleston County, SC?',
-          answer:
-            'Window care can address more than the main glass surface. Service from Soakd includes interior and exterior windows as well as screens, tracks, and sills, allowing multiple window components to receive attention. This is useful for Charleston County homes where environmental debris and routine household dust can collect in less noticeable areas.',
+          question: 'Do you serve North Charleston and West Ashley?',
+          answer: 'Yes. They do not have pages of their own yet, but we work in both. The [Charleston](/service-areas/charleston-county-sc/charleston) page covers West Ashley in more detail.',
         },
         {
-          question:
-            'Is professional window cleaning useful for multi-story homes in Charleston County, SC?',
-          answer:
-            'Yes. Upper-level exterior windows can be inconvenient and difficult for homeowners to maintain on their own. Professional equipment makes these areas more manageable as part of a structured service. Homeowners can rely on <a href="https://soakdcharleston.com/" style="text-decoration: underline; display: inline">Soakd</a> for window cleaning suited to multi-story properties and other residential window-care needs.',
+          question: 'Do you clean storefronts and offices?',
+          answer: 'Yes. We handle commercial storefronts, offices and maintenance contracts. Tell us your opening hours so we can work around customers.',
         },
       ],
     },
-
     map: {
       variant: 'location',
       query: 'Charleston County, SC',
-      heading: 'Window Cleaning Coverage Across Charleston County, SC',
-      subtext:
-        'Soakd serves homeowners seeking dependable window washing throughout Charleston County communities and surrounding Lowcountry areas. Residential window care can address interior and exterior glass along with screens, tracks, and sills, helping properties maintain cleaner views and a polished appearance. Local service is especially useful for homes affected by coastal exposure, seasonal pollen, humidity, and everyday environmental buildup.',
+      heading: 'All of Charleston County',
+      subtext: 'From the beach towns to the Ashley River and out to Seabrook. Most jobs are booked within 48 hours, and quotes are free.',
     },
   },
 };

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { X } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
+import { trackLead } from '@/lib/analytics';
 
 const STORAGE_KEY = 'soakd_popup_dismissed';
 
@@ -23,6 +24,7 @@ export default function QuotePopup() {
     e.preventDefault();
     setLoading(true);
     await base44.functions.invoke('handleContactForm', { ...form, email: '', message: '' });
+    trackLead('popup', form.service);
     setLoading(false);
     setSubmitted(true);
     setTimeout(() => setVisible(false), 3000);

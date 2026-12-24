@@ -56,22 +56,18 @@ function buildHub(entry) {
 }
 
 function buildSchema(entry) {
-  const isService = entry.type === 'location-service' || entry.type === 'primary-service';
+  const isArea = entry.type === 'county' || entry.type === 'city';
   const areaServed = entry.geoPlacename
     ? `${entry.geoPlacename}, ${BUSINESS.state}`
     : `${BUSINESS.city}, ${BUSINESS.state}`;
 
   return [
     localBusinessSchema,
-    ...(isService
-      ? [
-          serviceSchema(
-            entry.serviceName ?? entry.name,
-            entry.metaDescription,
-            areaServed
-          ),
-        ]
-      : []),
+    serviceSchema(
+      entry.serviceName ?? (isArea ? 'Exterior cleaning' : entry.name),
+      entry.metaDescription,
+      areaServed
+    ),
     ...(entry.copy.faq?.items?.length ? [faqSchema(entry.copy.faq.items)] : []),
     breadcrumbSchema(breadcrumbsFor(entry)),
   ];

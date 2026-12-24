@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Phone } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { BUSINESS } from '@/data/business';
+import { trackLead } from '@/lib/analytics';
 
 const SERVICES = [
   { value: 'window-cleaning', label: 'Window Cleaning' },
@@ -42,6 +43,7 @@ export default function QuoteForm({ preselectedService = '' }) {
         email: '',
         message: '',
       });
+      trackLead('hero_form', form.service);
       setStatus('sent');
     } catch (err) {
       console.error('Quote form submission failed:', err);

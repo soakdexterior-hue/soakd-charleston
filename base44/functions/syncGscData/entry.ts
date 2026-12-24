@@ -7,6 +7,11 @@ export default async function(req) {
   try {
     const base44 = createClientFromRequest(req);
 
+    // The URL is public. The weekly workflow calls it as an app admin, so it passes.
+    const user = await base44.auth.me().catch((e) => (e.status === 401 ? null : Promise.reject(e)));
+    if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 });
+    if (user.role !== 'admin') return Response.json({ error: 'Admins only' }, { status: 403 });
+
     const { accessToken } = await base44.asServiceRole.connectors.getConnection("google_search_console");
 
     const encodedSiteUrl = encodeURIComponent(SITE_URL);

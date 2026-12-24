@@ -4,6 +4,8 @@ import { CheckCircle, Phone, ArrowRight, Zap } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import CTASection from '../components/shared/CTASection';
 import SEO from '../components/shared/SEO';
+import { servicePageSchema } from '@/components/seo/SEOHead';
+import { JOB_PHOTOS } from '@/data/media';
 
 const SURFACES = [
   'Driveways and walkways',
@@ -21,6 +23,7 @@ export default function PressureWashing() {
         title="Pressure Washing Charleston SC | Soakd Pressure Washing"
         description="Expert pressure washing in Charleston SC. House washing, driveway cleaning & more. Fast response. Free quote at 843-826-6708."
         canonical="/pressure-washing"
+        schema={servicePageSchema('pressure-washing')}
       />
       <section className="relative overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-20">
@@ -85,6 +88,14 @@ export default function PressureWashing() {
                     <p className="text-sm text-muted-foreground">See the dramatic difference</p>
                   </div>
                 </div>
+                <img
+                  src={JOB_PHOTOS.patioBeforeAfter}
+                  alt="Before and after pressure washing: a covered concrete patio green with moss, then clean the same evening"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  className="w-full h-auto rounded-xl mb-4"
+                />
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   Our customers are always amazed at the transformation. Dark, stained concrete becomes bright and clean again. Green, mossy sidewalks look freshly poured. The results are dramatic and immediate — no waiting required.
                 </p>

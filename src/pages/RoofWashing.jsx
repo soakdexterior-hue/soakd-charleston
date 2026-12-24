@@ -4,6 +4,7 @@ import { CheckCircle, Phone, ArrowRight, ShieldCheck } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import CTASection from '../components/shared/CTASection';
 import SEO from '../components/shared/SEO';
+import { servicePageSchema } from '@/components/seo/SEOHead';
 import { IMAGES } from '@/data/media';
 
 const IDEAL_FOR = [
@@ -22,6 +23,7 @@ export default function RoofWashing() {
         title="Roof Washing Services Charleston SC | Soakd Pressure Washing"
         description="Professional roof washing in Charleston SC. Safe low-pressure soft washing removes algae, black streaks, and moss without damaging shingles or voiding your warranty. Call 843-826-6708."
         canonical="/roof-washing"
+        schema={servicePageSchema('roof-washing')}
       />
       <section className="relative overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-20">

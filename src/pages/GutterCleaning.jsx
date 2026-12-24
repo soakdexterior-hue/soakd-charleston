@@ -4,6 +4,7 @@ import { CheckCircle, Phone, ArrowRight, Award, AlertTriangle } from 'lucide-rea
 import { Button } from "@/components/ui/button";
 import CTASection from '../components/shared/CTASection';
 import SEO from '../components/shared/SEO';
+import { servicePageSchema } from '@/components/seo/SEOHead';
 
 const INCLUDED = [
   'Complete debris removal from all gutters',
@@ -29,6 +30,7 @@ export default function GutterCleaning() {
         title="Gutter Cleaning Charleston SC | Soakd Pressure Washing"
         description="Professional gutter cleaning in Charleston & Summerville SC. Protect your home today. Free quote at 843-826-6708."
         canonical="/gutter-cleaning"
+        schema={servicePageSchema('gutter-cleaning')}
       />
       <section className="relative overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-20">

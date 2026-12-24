@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Facebook, Star, ArrowUpRight } from 'lucide-react';
-import { GOOGLE_BUSINESS } from '@/data/business';
+import { BUSINESS, GOOGLE_BUSINESS, FACEBOOK_URL } from '@/data/business';
 import { childrenOf } from '@/data/seo-pages';
 
 const SERVICES = [
@@ -32,7 +32,7 @@ export default function Footer() {
               soakdcharleston.com
             </p>
             <div className="flex items-center gap-3">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Soakd on Facebook" className="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors">
+              <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" aria-label="Soakd on Facebook" className="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors">
                 <Facebook className="w-5 h-5" />
               </a>
               <a
@@ -102,7 +102,11 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3 text-white/70 text-sm">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
-                Charleston, SC &amp; Surrounding Areas
+                <span>
+                  {BUSINESS.address}
+                  <br />
+                  {BUSINESS.hours}
+                </span>
               </li>
               <li>
                 <a
@@ -147,7 +151,7 @@ export default function Footer() {
           <p className="text-white/50 text-sm">
             © 2026 Soakd Pressure Washing. All Rights Reserved.
           </p>
-          <div className="flex items-center gap-6 text-white/50 text-sm">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-white/50 text-sm">
              <Link to="/services" className="hover:text-white/80 transition-colors">Services</Link>
              <Link to="/service-areas" className="hover:text-white/80 transition-colors">Service Areas</Link>
              <Link to="/about" className="hover:text-white/80 transition-colors">About</Link>

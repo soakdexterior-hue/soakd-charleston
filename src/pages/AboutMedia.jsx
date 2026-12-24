@@ -16,7 +16,19 @@ const formatSize = (bytes) => {
   return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
 };
 
+// The noindex sits outside the sign-in gate: crawlers only ever see the gate.
 export default function AboutMedia() {
+  return (
+    <>
+      <Helmet>
+        <meta name="robots" content="noindex,nofollow" />
+      </Helmet>
+      <MediaManager />
+    </>
+  );
+}
+
+function MediaManager() {
   const { user, isLoadingAuth, navigateToLogin } = useAuth();
   const [query, setQuery] = useState('Reynolds');
   const [searching, setSearching] = useState(false);
@@ -129,7 +141,6 @@ export default function AboutMedia() {
   return (
     <>
       <Helmet>
-        <meta name="robots" content="noindex" />
         <title>About Page Media | Soakd Pressure Washing</title>
       </Helmet>
       <div className="min-h-screen bg-muted/30 py-8 md:py-12">

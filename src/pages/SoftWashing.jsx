@@ -4,6 +4,8 @@ import { CheckCircle, Phone, ArrowRight, ShieldCheck } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 import CTASection from '../components/shared/CTASection';
 import SEO from '../components/shared/SEO';
+import { servicePageSchema } from '@/components/seo/SEOHead';
+import { JOB_PHOTOS } from '@/data/media';
 
 const IDEAL_FOR = [
   'Vinyl and wood siding',
@@ -21,10 +23,11 @@ export default function SoftWashing() {
         title="Soft Washing Services Charleston SC | Soakd Pressure Washing"
         description="Safe soft washing services in Charleston SC. Gentle on your home, tough on dirt. Serving the Lowcountry. Call 843-826-6708."
         canonical="/soft-washing"
+        schema={servicePageSchema('soft-washing')}
       />
       <section className="relative overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-20">
-          <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/5650f7cc5_doublecleaning.png" alt="Soakd crew washing a white Charleston SC home" className="w-full h-full object-cover" />
+          <img src={JOB_PHOTOS.softWashShingleHome} alt="Soakd technician rinsing a shingle-sided home beside a palmetto" className="w-full h-full object-cover" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-primary/80 to-primary" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 py-20 md:py-28 text-center">
@@ -74,7 +77,7 @@ export default function SoftWashing() {
             </div>
             <div className="space-y-6">
               <div className="rounded-2xl overflow-hidden shadow-lg">
-                <img src="https://media.base44.com/images/public/69bdabf65e992908c9993001/b6652a928_AJwashingporch2.png" alt="Soakd technician washing the siding of a Charleston SC porch" className="w-full aspect-[4/5] object-cover" />
+                <img src={JOB_PHOTOS.softWashShinglesPortrait} alt="Soakd technician soft washing painted shingle siding" className="w-full aspect-[4/5] object-cover" />
               </div>
               <div className="bg-white rounded-2xl p-8 border shadow-sm">
                 <div className="flex items-center gap-3 mb-4">

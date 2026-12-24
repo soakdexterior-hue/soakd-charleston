@@ -1,10 +1,11 @@
-import { WINDOW_CLEANING } from '../media.js';
+import { IMAGES } from '../media.js';
 
 /**
- * Beaufort County, SC — county page (Nested Broad Stroke). July '26 batch.
+ * Beaufort County, SC — county page.
  *
- * Copy is Karan's, verbatim. External Beaufort County link sits in the second
- * Benefits bullet; the internal home link opens the map description.
+ * Covers every exterior service, not only windows. Keep the copy specific to
+ * this place: if a paragraph would still be true with another town's name in it,
+ * rewrite it. No invented jobs, prices, statistics or reviews.
  */
 export default {
   type: 'county',
@@ -12,92 +13,90 @@ export default {
   parentPath: '/service-areas',
   name: 'Beaufort County, SC',
   geoPlacename: 'Beaufort County',
-  // Image path mirrors the page URL.
   cardImage: '/images/service-areas/beaufort-county-sc.jpg',
+  cardDescription: 'Beaufort, Bluffton and Hilton Head Island, by planned visit.',
 
-  metaTitle: 'Reliable Window Cleaning in Beaufort County, SC | Soakd Pressure Washing',
+  metaTitle: 'Beaufort County SC Exterior Cleaning Services | Soakd',
   metaDescription:
-    'Soakd offers reliable window cleaning in Beaufort County, SC with detailed care for clearer glass and maintained homes. Schedule service. Call Now!',
+    'Planned exterior cleaning visits for Beaufort, Bluffton and Hilton Head Island homes, villas and rentals. Request dates and a free quote online.',
 
   copy: {
     hero: {
-      headline: 'Reliable Window Cleaning in Beaufort County, SC',
+      headline: 'Exterior Cleaning in Beaufort County, SC',
       subtext:
-        'Soakd provides reliable window cleaning in Beaufort County, SC for homeowners looking to remove visible buildup and restore clearer views throughout their property. From exterior panes exposed to Lowcountry conditions to interior glass and surrounding window components, detailed service makes routine upkeep easier while helping homes maintain a clean, cared-for appearance.',
+        'Beaufort County is the southern end of our service area. We are based in Charleston, so we plan these visits ahead and try to get as much done as we can in one trip: house wash, windows, driveway and gutters together.',
       image: '/images/service-areas/beaufort-county-sc.jpg',
       imageAlt: 'Historic architecture in Beaufort County, SC',
       formTitle: 'Get a Free Quote in Beaufort County',
     },
-
     benefits: {
-      heading: 'Why Choose Soakd for Reliable Window Cleaning in Beaufort County, SC?',
-      subheading: 'Efficient. Thorough. Dependable.',
-      image: WINDOW_CLEANING.waterFedPoleExterior,
-      imageAlt: 'Water-fed pole reaching upper windows on a Beaufort County SC home',
+      eyebrow: 'What we clean',
+      heading: 'Make one visit count',
+      subheading: 'A full exterior service, in the order we would do it.',
+      image: IMAGES.teamWalking,
+      imageAlt: 'Soakd crew walking under live oaks hung with Spanish moss',
       items: [
         {
-          title: 'Convenient Window Care for Busy Households',
-          text: 'Keeping windows clean can become another time-consuming project for homeowners balancing work, family, and property maintenance. Soakd simplifies the process with professional service that addresses window-care needs in an organized visit, making it easier to maintain clear glass without dedicating personal time to extensive cleaning.',
+          title: 'First, gutters and roof',
+          text: '[Gutter cleaning](/gutter-cleaning) and low-pressure [roof washing](/roof-washing) come first, since everything up there ends up below.',
         },
         {
-          title: 'A Complete Approach to Window Cleaning',
-          text: 'Soakd addresses interior and exterior glass along with screens, tracks, and sills, creating a more thorough result than simply spot-cleaning visible panes. For homes throughout <a href="https://www.beaufortcountysc.gov/" target="_blank" style="text-decoration: underline; display: inline">Beaufort County, SC</a>, this process helps tackle dirt and environmental buildup that can settle across multiple parts of a window.',
+          title: 'Then siding and porches',
+          text: '[Soft washing](/soft-washing) removes mildew and salt from walls, trim and porch ceilings.',
         },
         {
-          title: 'Reliable Attention Across the Property',
-          text: 'Different windows can accumulate grime at different rates depending on their position, exposure, and accessibility. Soakd takes a consistent approach across the property, helping homeowners avoid a patchwork appearance where easily reached panes look clean while elevated or less convenient windows remain visibly affected by buildup.',
+          title: 'Then windows',
+          text: '[Window cleaning](/window-cleaning) goes after the wash, so the glass is not splashed once it is clean.',
+        },
+        {
+          title: 'Last, concrete',
+          text: '[Pressure washing](/pressure-washing) the driveway and walks clears away whatever came off the house.',
         },
       ],
     },
-
     why: {
-      heading: 'Why Reliable Window Cleaning in Beaufort County, SC Matters',
-      subheading: 'Coastal Care. Clearer Views.',
-      image: WINDOW_CLEANING.highRiseExterior,
-      imageAlt: 'Cleaning elevated exterior glass that is hard to reach from inside',
+      eyebrow: 'Around the county',
+      heading: 'Three towns, three sets of priorities',
+      subheading: 'Pick yours for the details.',
+      image: IMAGES.porchWashing,
+      imageAlt: 'Soakd technician cleaning a porch wall and windows',
       items: [
         {
-          title: 'Lowcountry Conditions Affect Exterior Windows',
-          text: 'Beaufort County’s coastal environment can leave exterior glass exposed to humidity, airborne residue, pollen, and changing weather. Over time, these conditions can reduce clarity and make windows appear dull. Routine cleaning removes accumulated surface grime and supports a cleaner appearance as part of regular residential property maintenance.',
+          title: 'Beaufort',
+          text: 'Historic porches, old glass and tabby call for the gentlest methods. See [Beaufort](/service-areas/beaufort-county-sc/beaufort).',
         },
         {
-          title: 'Clean Windows Help Homes Feel Ready',
-          text: 'Whether residents are preparing for guests, completing seasonal upkeep, settling into a property, or getting a home ready for an important occasion, windows can noticeably influence presentation. Reliable window cleaning in Beaufort County, SC helps address fingerprints, spots, and outdoor buildup so the property feels brighter and better maintained.',
+          title: 'Bluffton',
+          text: 'Old Town cottages on one hand, new communities with construction dust on the other. See [Bluffton](/service-areas/beaufort-county-sc/bluffton).',
         },
         {
-          title: 'Property Layout Can Complicate Routine Cleaning',
-          text: 'Larger residences and multi-story homes may include windows that are awkward to access during normal household cleaning. Professional window service makes these property conditions easier to manage, providing a practical option for maintaining upper-level and exterior glass alongside the more accessible windows homeowners encounter during everyday cleaning.',
+          title: 'Hilton Head Island',
+          text: 'Gate passes, rental calendars and heavy shade shape the job. See [Hilton Head Island](/service-areas/beaufort-county-sc/hilton-head-island).',
         },
       ],
     },
-
     faq: {
+      title: 'Beaufort County Exterior Cleaning Questions',
       items: [
         {
-          question: 'Do coastal homes need professional window cleaning in Beaufort County, SC?',
-          answer:
-            'Professional service can be useful when coastal conditions leave noticeable residue on exterior glass or when homeowners want more thorough window maintenance. Humidity, pollen, airborne debris, and location can affect individual properties differently. Soakd provides detailed window care that helps Beaufort County homeowners address buildup across accessible and harder-to-manage windows.',
+          question: 'Do you really come from Charleston?',
+          answer: 'Yes. We are a Charleston company, not a franchise with a local office. That is why we ask Beaufort County customers to plan ahead and tell us everything they want done.',
         },
         {
-          question:
-            'How can window cleaning help before hosting guests at a Beaufort County, SC home?',
-          answer:
-            'Clean windows can make living spaces appear brighter and improve the overall presentation of a home before visitors arrive. Removing fingerprints, spots, and exterior grime also complements other household cleaning. Soakd can address interior and exterior glass plus surrounding window components, helping homeowners prepare the property without adding another extensive cleaning project.',
+          question: 'Can you handle a rental or second home?',
+          answer: 'Yes. Give us your open dates, the gate instructions and the name of the person who can approve the quote. Exterior-only visits usually do not need anyone at the house.',
         },
         {
-          question: 'What should homeowners expect from window cleaning in Beaufort County, SC?',
-          answer:
-            'Homeowners can expect service focused on removing visible buildup while addressing multiple window components rather than only the main panes. Soakd’s window cleaning includes interior and exterior windows, screens, tracks, and sills, providing a detailed approach for properties affected by ordinary household grime, pollen, and Lowcountry environmental exposure.',
+          question: 'Can neighbors share a visit?',
+          answer: 'Yes, and it helps. If two or three homes nearby want work done, mention it in your request so we can plan them for the same trip.',
         },
       ],
     },
-
     map: {
       variant: 'location',
       query: 'Beaufort County, SC',
-      heading: 'Beaufort County, SC Window Washing Service Coverage',
-      subtext:
-        '<a href="https://soakdcharleston.com/" style="text-decoration: underline; display: inline">Soakd</a> provides residential window washing for properties within its Lowcountry service area, helping homeowners maintain clearer glass and cleaner window components. Beaufort County, SC window washing can address interior and exterior panes, screens, tracks, and sills while supporting homes affected by everyday dirt, seasonal pollen, humidity, and environmental residue common to coastal surroundings.',
+      heading: 'Serving Beaufort County',
+      subtext: 'Beaufort, Port Royal, Bluffton, Okatie and Hilton Head Island are all in [Beaufort County](https://www.beaufortcountysc.gov/). Not listed? Ask us.',
     },
   },
 };
